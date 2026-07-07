@@ -15,4 +15,4 @@ COPY . .
 COPY --from=frontend /app/matcher/dist ./matcher/dist
 ENV PORT=8080
 EXPOSE 8080
-CMD ["sh", "-c", "gunicorn -b 0.0.0.0:${PORT:-8080} -w 1 -k gthread --threads 8 --timeout 120 live_queue_server:app"]
+CMD ["gunicorn", "-c", "gunicorn.conf.py", "live_queue_server:app"]
