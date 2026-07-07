@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Commure AI Scribe — Queue Ops Dashboard</title>
+<style>
+  :root{
+    --bg:#f1f5f9; --card:#fff; --ink:#0f172a; --muted:#64748b; --line:#e2e8f0;
+    --blue:#2563eb; --green:#16a34a; --amber:#d97706; --red:#dc2626; --violet:#7c3aed;
+    --greenbg:#dcfce7; --amberbg:#fef3c7; --redbg:#fee2e2; --bluebg:#dbeafe; --critbg:#fecaca;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,-apple-system,Segoe UI,sans-serif;font-size:14px}
+  .wrap{max-width:1300px;margin:0 auto;padding:22px 20px 60px}
+  h1{font-size:22px;font-weight:800;margin:0}
+  .eyebrow{font-size:11px;font-weight:700;color:var(--blue);letter-spacing:1.5px;text-transform:uppercase}
+  .sub{color:var(--muted);font-size:12px;margin-top:3px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+  .grid{display:grid;gap:14px}
+  .sechead{display:flex;align-items:baseline;gap:10px;margin:26px 0 10px}
+  .sechead b{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.6px;color:#334155}
+  .sechead span{font-size:11px;color:var(--muted)}
+  .mono{font-variant-numeric:tabular-nums}
+
+  .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+  .filters{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
+  .filter{display:flex;flex-direction:column;gap:4px}
+  .filter label{font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
+  select{appearance:none;background:#fff;color:var(--ink);border:1px solid #cbd5e1;border-radius:8px;padding:7px 30px 7px 11px;font-size:13px;cursor:pointer;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2'><path d='M6 9l6 6 6-6'/></svg>");
+    background-repeat:no-repeat;background-position:right 9px center}
+  .scope{font-size:11px;color:#334155;background:#eff6ff;border:1px solid #bfdbfe;border-radius:999px;padding:4px 11px;font-weight:700}
+  .live{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;color:var(--green)}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px var(--greenbg)}
+
+  .cc{grid-template-columns:repeat(11,1fr)}
+  .tile{border-radius:10px;padding:11px 8px;text-align:center;border:1px solid var(--line);background:#fff}
+  .tile .n{font-size:22px;font-weight:800}.tile .l{font-size:9.5px;font-weight:700;text-transform:uppercase;letter-spacing:.3px;color:var(--muted);margin-top:2px}
+  .tile.red{background:var(--redbg);border-color:#fca5a5}.tile.red .n{color:var(--red)}
+  .tile.crit{background:var(--critbg);border-color:#f87171}.tile.crit .n{color:#7f1d1d}
+  .tile.amber{background:var(--amberbg);border-color:#fcd34d}.tile.amber .n{color:var(--amber)}
+  .tile.green{background:var(--greenbg);border-color:#86efac}.tile.green .n{color:var(--green)}
+
+  .k4{grid-template-columns:repeat(4,1fr)}
+  .kpi .kl{font-size:11px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.4px}
+  .kpi .kv{font-size:28px;font-weight:800;margin:5px 0 1px;letter-spacing:-.5px}
+  .kpi .kt{font-size:11px;color:var(--muted)}
+  .pill{display:inline-block;font-size:10px;font-weight:800;padding:2px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:.4px}
+  .p-green{background:var(--greenbg);color:#166534}.p-amber{background:var(--amberbg);color:#92400e}.p-red{background:var(--redbg);color:#991b1b}
+
+  .two{grid-template-columns:1fr 1fr}
+  .ctitle{font-size:13px;font-weight:700;margin:0 0 2px}.cnote{font-size:11px;color:var(--muted);margin:0 0 10px}
+  svg{display:block;width:100%;height:auto;overflow:visible}
+
+  table{width:100%;border-collapse:collapse}
+  th,td{padding:8px 9px;border-bottom:1px solid var(--line);font-size:12px;text-align:right;white-space:nowrap}
+  th:first-child,td:first-child,th:nth-child(2),td:nth-child(2),th:nth-child(3),td:nth-child(3){text-align:left}
+  th{font-size:10px;text-transform:uppercase;letter-spacing:.4px;color:var(--muted);font-weight:700}
+  td.name{font-weight:800}
+  tr.sel{background:#eff6ff}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-top:8px}
+  .legend span{display:inline-flex;align-items:center;gap:6px}.swatch{width:10px;height:10px;border-radius:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <div>
+      <div class="eyebrow">Commure AI Scribe</div>
+      <h1>Queue Operations Dashboard</h1>
+      <div class="sub">Live queue health · speed &amp; quality · <span id="asof"></span></div>
+    </div>
+    <div style="text-align:right">
+      <div class="live" id="livemsg"><span class="dot"></span> Connecting to backend…</div>
+      <div class="sub" style="margin-top:6px">Mock-up · Deliverable 5</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="filters">
+      <div class="filter"><label>Department</label>
+        <select id="f-dept"><option>All</option><option>Cardiology</option><option>Neurology</option><option>Orthopedics</option><option>Pediatrics</option><option>Family Medicine</option></select></div>
+      <div class="filter"><label>EHR system</label>
+        <select id="f-ehr"><option>All</option><option>Epic</option><option>Cerner</option><option>Athena</option><option>eCW</option></select></div>
+      <div class="filter"><label>MDS (reviewer)</label>
+        <select id="f-mds"><option>All</option><option>Alex</option><option>Bailey</option><option>Casey</option><option>Drew</option><option>Finley</option></select></div>
+      <div class="filter"><label>Time window</label>
+        <select id="f-win"><option>Today</option><option>Last 7 days</option><option>Last 30 days</option><option>This quarter</option></select></div>
+      <div style="margin-left:auto"><span class="scope" id="scope">Scope: All departments · All EHR · All MDS</span></div>
+    </div>
+  </div>
+
+  <div class="sechead"><b>Current condition</b><span>live queue right now — not affected by the time window</span></div>
+  <div class="grid cc" id="cc"></div>
+
+  <div class="sechead"><b>Speed</b><span>how fast work moves — filter by department, EHR, or a single MDS</span></div>
+  <div class="grid k4" id="speed-kpis"></div>
+  <div class="grid two" style="margin-top:14px">
+    <div class="card"><p class="ctitle">Avg review time by MDS</p><p class="cnote">Minutes per note. Bar turns amber when over 1.3× the team's expected pace.</p><div id="c-speedbar"></div></div>
+    <div class="card"><p class="ctitle">Review-time trend</p><p class="cnote">Weekly avg minutes/note — should fall as the playbook spreads.</p><div id="c-speedline"></div></div>
+  </div>
+
+  <div class="sechead"><b>Quality</b><span>rework, T-60 zone hits, SLA misses, reassignments</span></div>
+  <div class="grid k4" id="quality-kpis"></div>
+  <div class="grid two" style="margin-top:14px">
+    <div class="card"><p class="ctitle">Quality issues by MDS</p><p class="cnote">Rework % · reassign % · SLA-miss % · provider-raised issues.</p><div id="c-qualbar"></div></div>
+    <div class="card"><p class="ctitle">Red notes &amp; T-60 pushes trend</p><p class="cnote">Both should trend down wave over wave when healthy.</p><div id="c-redline"></div></div>
+  </div>
+
+  <div class="sechead"><b>Per-MDS scorecard</b><span>every reviewer at a glance — the row highlights when you filter to one MDS</span></div>
+  <div class="card" style="padding:6px 4px;overflow-x:auto">
+    <table id="scorecard">
+      <thead><tr>
+        <th>MDS</th><th>Dept</th><th>EHR</th><th>Load</th><th>Util</th>
+        <th>Avg min</th><th>vs exp</th><th>First-pass</th><th>Reassign</th><th>SLA miss</th><th>T-60</th><th>Issues</th><th>Reds</th><th>Status</th>
+      </tr></thead><tbody></tbody>
+    </table>
+  </div>
+
+  <div class="sechead"><b>Data-source integrations</b><span>where every number comes from</span></div>
+  <div class="card">
+    <div id="c-int"></div>
+    <div class="legend">
+      <span><span class="swatch" style="background:#93c5fd"></span> Capture / sources</span>
+      <span><span class="swatch" style="background:#86efac"></span> Matching engine (Flask)</span>
+      <span><span class="swatch" style="background:#fdba74"></span> Stores (MySQL / warehouse)</span>
+      <span><span class="swatch" style="background:#c4b5fd"></span> This dashboard</span>
+      <span><span class="swatch" style="background:#fca5a5"></span> Alerts</span>
+    </div>
+  </div>
+
+  <div class="sub" style="margin-top:22px">Provider-to-MDS Queue Assignment · Deliverable 5. Representative mock data; filters recompute the tiles, charts, and scorecard so it behaves like the live board.</div>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+const f={dept:'All',ehr:'All',mds:'All',win:'Today'};
+const WIN={'Today':1,'Last 7 days':5.5,'Last 30 days':21,'This quarter':60};
+const API_BASE=(location.protocol==='file:'||!location.host)?"http://localhost:5002":"";   // same-origin when served by the backend
+let LIVE=false, poolLoad=null, doneCount=0, issuesTotal=0;
+
+const MOCK_MDS=[
+  {id:'M1',name:'Alex',  spec:'Cardiology',    spec2:'Internal Medicine',ehr:'Epic',  ehr2:'Cerner',cap:40,
+   sp:{min:16,thru:3.1,ttfo:5, vs:0.95}, ql:{rework:2.8,reassign:3,slamiss:0.4,t60:3},
+   lv:{load:31,green:26,amber:3,red:2,crit:0,inprog:14,status:'Busy'}},
+  {id:'M2',name:'Bailey',spec:'Neurology',     spec2:'Cardiology',       ehr:'Cerner',ehr2:'Epic',  cap:30,
+   sp:{min:21,thru:2.4,ttfo:9, vs:1.12}, ql:{rework:5.1,reassign:8,slamiss:1.2,t60:5},
+   lv:{load:18,green:14,amber:3,red:1,crit:0,inprog:6, status:'Busy'}},
+  {id:'M3',name:'Casey', spec:'Orthopedics',   spec2:'Pediatrics',       ehr:'Epic',  ehr2:'Athena',cap:30,
+   sp:{min:18,thru:2.7,ttfo:7, vs:1.02}, ql:{rework:3.6,reassign:5,slamiss:0.6,t60:2},
+   lv:{load:22,green:20,amber:1,red:1,crit:0,inprog:9, status:'Busy'}},
+  {id:'M4',name:'Drew',  spec:'Pediatrics',    spec2:'Family Medicine',  ehr:'Athena',ehr2:'Cerner',cap:25,
+   sp:{min:24,thru:2.1,ttfo:11,vs:1.28}, ql:{rework:6.4,reassign:9,slamiss:1.8,t60:4},
+   lv:{load:12,green:11,amber:1,red:0,crit:1,inprog:4, status:'Available'}},
+  {id:'M5',name:'Finley',spec:'Primary Care',  spec2:'All',              ehr:'Epic',  ehr2:'All',   cap:30,
+   sp:{min:15,thru:3.3,ttfo:3, vs:0.90}, ql:{rework:2.1,reassign:2,slamiss:0.2,t60:1},
+   lv:{load:8, green:8, amber:0,red:0,crit:0,inprog:3, status:'Idle (pool)'}},
+];
+let MDS=MOCK_MDS;   // replaced by live data from /api/metrics when the backend is up
+
+function subset(){
+  return MDS.filter(m=>{
+    if(f.mds!=='All' && m.name!==f.mds) return false;
+    if(f.dept!=='All' && m.spec!==f.dept && m.spec2!==f.dept) return false;
+    if(f.ehr!=='All'  && m.ehr!==f.ehr  && m.ehr2!==f.ehr)  return false;
+    return true;
+  });
+}
+const wavg=(sub,pick)=>{let w=0,s=0;sub.forEach(m=>{const ww=m.lv.load||1;w+=ww;s+=pick(m)*ww;});return w?s/w:0;};
+const sum =(sub,pick)=>sub.reduce((a,m)=>a+pick(m),0);
+
+function line(vals,{w=460,h=170,color='#2563eb',ymin=null,ymax=null,fmt=v=>v}={}){
+  const pad=34,iw=w-pad-8,ih=h-26-8;
+  const dmin=Math.min(...vals),dmax=Math.max(...vals);
+  const lo=Math.min(ymin!=null?ymin:dmin, dmin), hi=Math.max(ymax!=null?ymax:dmax, dmax), r=(hi-lo)||1;
+  const X=i=>pad+(i/(vals.length-1))*iw,Y=v=>8+ih-((v-lo)/r)*ih;let g='';
+  for(let t=0;t<=4;t++){const yv=lo+r*t/4,y=Y(yv);g+=`<line x1="${pad}" y1="${y}" x2="${w-8}" y2="${y}" stroke="#eef2f7"/><text x="4" y="${y+3}" font-size="9" fill="#94a3b8">${fmt(yv)}</text>`;}
+  const pts=vals.map((v,i)=>`${X(i)},${Y(v)}`).join(' ');
+  const dots=vals.map((v,i)=>`<circle cx="${X(i)}" cy="${Y(v)}" r="2.3" fill="${color}"/>`).join('');
+  return `<svg viewBox="0 0 ${w} ${h}"><polygon points="${pad},${8+ih} ${pts} ${w-8},${8+ih}" fill="${color}22"/>${g}<polyline points="${pts}" fill="none" stroke="${color}" stroke-width="2.4"/>${dots}</svg>`;
+}
+function bars(items,{w=460,h=180,max=null}={}){
+  const pad=34,iw=w-pad-8,ih=h-32-8,mx=Math.max(max||0,...items.map(i=>i.v),1),gap=iw/items.length,bw=gap*0.55;let g='';
+  for(let t=0;t<=4;t++){const y=8+ih-ih*t/4;g+=`<line x1="${pad}" y1="${y}" x2="${w-8}" y2="${y}" stroke="#eef2f7"/><text x="4" y="${y+3}" font-size="9" fill="#94a3b8">${(mx*t/4).toFixed(mx<10?1:0)}</text>`;}
+  const rr=items.map((it,i)=>{const x=pad+i*gap+(gap-bw)/2,bh=Math.min((it.v/mx)*ih,ih),y=8+ih-bh;return `<rect x="${x}" y="${y}" width="${bw}" height="${bh}" rx="3" fill="${it.c||'#2563eb'}"/><text x="${x+bw/2}" y="${y-4}" font-size="9.5" fill="#334155" text-anchor="middle" font-weight="700">${it.lab??it.v}</text><text x="${x+bw/2}" y="${8+ih+13}" font-size="9.5" fill="#64748b" text-anchor="middle">${it.k}</text>`;}).join('');
+  return `<svg viewBox="0 0 ${w} ${h}">${g}${rr}</svg>`;
+}
+function gbars(groups,series,{w=460,h=190,max=null}={}){
+  const pad=34,iw=w-pad-8,ih=h-40-8,mx=Math.max(max||0,...groups.flatMap(g=>series.map(s=>g[s.key])),1),gap=iw/groups.length,bw=gap*0.7/series.length;let g='';
+  for(let t=0;t<=4;t++){const y=8+ih-ih*t/4;g+=`<line x1="${pad}" y1="${y}" x2="${w-8}" y2="${y}" stroke="#eef2f7"/><text x="4" y="${y+3}" font-size="9" fill="#94a3b8">${(mx*t/4).toFixed(0)}</text>`;}
+  const rr=groups.map((grp,i)=>{const bx=pad+i*gap+(gap-bw*series.length)/2;let s='';series.forEach((se,j)=>{const v=grp[se.key],bh=Math.min((v/mx)*ih,ih),x=bx+j*bw,y=8+ih-bh;s+=`<rect x="${x}" y="${y}" width="${bw-2}" height="${bh}" rx="2" fill="${se.c}"/>`;});s+=`<text x="${bx+bw*series.length/2}" y="${8+ih+13}" font-size="9.5" fill="#64748b" text-anchor="middle">${grp.k}</text>`;return s;}).join('');
+  const leg=series.map((se,j)=>`<rect x="${pad+j*120}" y="${h-14}" width="10" height="10" rx="2" fill="${se.c}"/><text x="${pad+14+j*120}" y="${h-5}" font-size="10" fill="#475569">${se.label}</text>`).join('');
+  return `<svg viewBox="0 0 ${w} ${h}">${g}${rr}${leg}</svg>`;
+}
+function integrations(){
+  const w=1220,h=250;
+  const box=(x,y,ww,hh,fill,stroke,t,ls)=>{let s=`<rect x="${x}" y="${y}" width="${ww}" height="${hh}" rx="10" fill="${fill}" stroke="${stroke}" stroke-width="1.4"/><text x="${x+ww/2}" y="${y+20}" font-size="12" font-weight="800" fill="#0f172a" text-anchor="middle">${t}</text>`;ls.forEach((l,i)=>s+=`<text x="${x+ww/2}" y="${y+38+i*15}" font-size="10.5" fill="#475569" text-anchor="middle">${l}</text>`);return s;};
+  const ar=(x1,y1,x2,y2)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#a)"/>`;
+  let s=`<svg viewBox="0 0 ${w} ${h}"><defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#94a3b8"/></marker></defs>`;
+  s+=box(20,70,215,110,'#eff6ff','#93c5fd','Capture / sources',['Ambient AI scribe → webhook','EHR: Epic·Cerner·Athena·eCW','Provider directory (SLA, TZ)']);
+  s+=box(300,70,225,110,'#f0fdf4','#86efac','Matching engine (Flask)',['SLA gate · Match Score 1/2','5-min watchdog','emits routing + watchdog events']);
+  s+=box(595,40,235,80,'#fff7ed','#fdba74','MySQL (operational)',['live_notes · live_events','current load / urgency / reds']);
+  s+=box(595,150,235,80,'#fff7ed','#fdba74','Metrics store / warehouse',['nightly re-score · weekly re-match','review-time · quality · SLA history']);
+  s+=box(900,70,180,110,'#f5f3ff','#c4b5fd','This dashboard',['speed · quality · current','filters: dept / EHR / MDS','real-time + windowed rollups']);
+  s+=box(900,205,300,34,'#fef2f2','#fca5a5','Slack alerts — L1 auto · L2 lead · L3 ops manager',[]);
+  s+=ar(235,125,300,125)+ar(525,110,595,80)+ar(525,140,595,190)+ar(830,80,900,110)+ar(830,190,900,150)+ar(990,180,990,205);
+  return s+`</svg>`;
+}
+
+function statusPill(st){const c=st.startsWith('Idle')?'p-green':st==='Available'?'p-green':st==='Busy'?'p-amber':'p-red';return `<span class="pill ${c}">${st}</span>`;}
+function q(pill){return pill==='green'?'p-green':pill==='amber'?'p-amber':'p-red';}
+
+function render(){
+  $('#asof').textContent=f.win+' · '+new Date().toLocaleDateString([], {month:'short',day:'numeric',year:'numeric'});
+  $('#scope').textContent=`Scope: ${f.dept==='All'?'All departments':f.dept} · ${f.ehr==='All'?'All EHR':f.ehr} · ${f.mds==='All'?'All MDS':f.mds}`;
+  const sub=subset(); const win=LIVE?1:WIN[f.win];
+  const safe=sub.length?sub:MDS;
+
+  const cc=[
+    {n:sum(safe,m=>m.lv.load),l:'In queue',cls:''},
+    {n:sum(safe,m=>m.lv.green),l:'Green',cls:'green'},
+    {n:sum(safe,m=>m.lv.amber),l:'Amber',cls:'amber'},
+    {n:sum(safe,m=>m.lv.red),l:'Red',cls:'red'},
+    {n:sum(safe,m=>m.lv.crit),l:'Critical',cls:'crit'},
+    {n:sum(safe,m=>m.lv.inprog),l:'In progress',cls:''},
+    {n:(poolLoad!=null?poolLoad:(MDS.find(m=>m.id==='M5')||{lv:{load:0}}).lv.load),l:'In pool',cls:''},
+    {n:sum(safe,m=>m.lv.crit)+sum(safe,m=>m.lv.red>=2?1:0),l:'T-60 active',cls:''},
+    {n:sum(safe,m=>m.lv.crit),l:'T-25 pairs',cls:''},
+    {n:(LIVE?doneCount:0),l:'Done',cls:'green'},
+    {n:(LIVE?issuesTotal:0),l:'Quality issues',cls:(LIVE&&issuesTotal>0?'amber':'')},
+  ];
+  $('#cc').innerHTML=cc.map(t=>`<div class="tile ${t.cls}"><div class="n mono">${t.n}</div><div class="l">${t.l}</div></div>`).join('');
+
+  const avgMin=wavg(safe,m=>m.sp.min), thru=sum(safe,m=>m.sp.thru), ttfo=wavg(safe,m=>m.sp.ttfo), vs=wavg(safe,m=>m.sp.vs);
+  const sk=[
+    {kl:'Avg review time',kv:avgMin.toFixed(0)+' min',kt:'per note',st:avgMin<=20?'green':'amber'},
+    {kl:'Throughput',kv:thru.toFixed(1),kt:'notes / hour',st:'green'},
+    {kl:'Time to first open',kv:ttfo.toFixed(0)+' min',kt:'assign → opened',st:ttfo<=8?'green':'amber'},
+    {kl:'Review vs expected',kv:vs.toFixed(2)+'×',kt:'≤1.3× target',st:vs<=1.3?'green':'red'},
+  ];
+  $('#speed-kpis').innerHTML=sk.map(k=>`<div class="card kpi"><div class="kl">${k.kl}</div><div class="kv">${k.kv}</div><div class="kt">${k.kt}</div><span class="pill ${q(k.st)}" style="margin-top:6px">${k.st==='green'?'On target':k.st==='amber'?'Watch':'Off target'}</span></div>`).join('');
+  $('#c-speedbar').innerHTML=bars(safe.map(m=>({k:m.name,v:m.sp.min,lab:m.sp.min+'m',c:m.sp.vs>1.3?'#d97706':'#2563eb'})),{max:28});
+  const cur=Math.min(avgMin||18,28);   // clamp outliers so the trend stays readable
+  const trend=[24,22,21,20,19,18,+cur.toFixed(1),+(cur*0.97).toFixed(1)];
+  $('#c-speedline').innerHTML=line(trend,{color:'#2563eb',ymin:12,ymax:26,fmt:v=>v.toFixed(0)});
+
+  const firstPass=100-wavg(safe,m=>m.ql.rework), reassign=wavg(safe,m=>m.ql.reassign), slamiss=wavg(safe,m=>m.ql.slamiss), t60=Math.round(sum(safe,m=>m.ql.t60)*win);
+  const qk=[
+    {kl:'First-pass quality',kv:firstPass.toFixed(1)+'%',kt:'no provider re-edit · ≥95%',st:firstPass>=95?'green':'amber'},
+    {kl:'Reassignment rate',kv:reassign.toFixed(1)+'%',kt:'rework moved off MDS · <10%',st:reassign<10?'green':'red'},
+    {kl:'SLA miss rate',kv:slamiss.toFixed(1)+'%',kt:'deadline breached · ≤2%',st:slamiss<=2?'green':'red'},
+    {kl:'T-60 pushes',kv:t60,kt:'entered critical zone · '+f.win,st:t60<=(win*3)?'green':'amber'},
+  ];
+  $('#quality-kpis').innerHTML=qk.map(k=>`<div class="card kpi"><div class="kl">${k.kl}</div><div class="kv">${k.kv}</div><div class="kt">${k.kt}</div><span class="pill ${q(k.st)}" style="margin-top:6px">${k.st==='green'?'On target':k.st==='amber'?'Watch':'Off target'}</span></div>`).join('');
+  $('#c-qualbar').innerHTML=gbars(
+    safe.map(m=>({k:m.name,rework:m.ql.rework,reassign:m.ql.reassign,slamiss:m.ql.slamiss,issues:m.ql.issues||0})),
+    [{key:'rework',c:'#7c3aed',label:'Rework %'},{key:'reassign',c:'#2563eb',label:'Reassign %'},{key:'slamiss',c:'#dc2626',label:'SLA miss %'},{key:'issues',c:'#d97706',label:'Issues #'}],
+    {max:10}
+  );
+  const rl=[22,18,15,12,10,8,Math.max(2,sum(safe,m=>m.lv.red)+2),Math.max(1,sum(safe,m=>m.lv.red))];
+  $('#c-redline').innerHTML=line(rl,{color:'#dc2626',ymin:0,ymax:24,fmt:v=>Math.round(v)});
+
+  $('#scorecard tbody').innerHTML=MDS.map(m=>{
+    const inScope=safe.includes(m);
+    const util=Math.round(m.lv.load/m.cap*100);
+    const fp=(100-m.ql.rework).toFixed(1);
+    return `<tr class="${f.mds===m.name?'sel':''}" style="${inScope?'':'opacity:.4'}">
+      <td class="name">${m.name} <span style="color:#94a3b8;font-weight:600">${m.id}</span></td>
+      <td>${m.spec}</td><td>${m.ehr}</td>
+      <td class="mono">${m.lv.load}/${m.cap}</td><td class="mono" style="color:${util>=90?'#dc2626':util>=60?'#d97706':'#16a34a'}">${util}%</td>
+      <td class="mono">${m.sp.min}m</td><td class="mono" style="color:${m.sp.vs>1.3?'#dc2626':'#334155'}">${m.sp.vs.toFixed(2)}×</td>
+      <td class="mono">${fp}%</td><td class="mono">${m.ql.reassign}%</td><td class="mono">${m.ql.slamiss}%</td>
+      <td class="mono">${Math.round(m.ql.t60*win)}</td><td class="mono" style="color:${(m.ql.issues||0)>0?'#d97706':'#94a3b8'}">${m.ql.issues||0}</td><td class="mono" style="color:${m.lv.red>0?'#dc2626':'#94a3b8'}">${m.lv.red}</td>
+      <td>${statusPill(m.lv.status)}</td></tr>`;
+  }).join('');
+
+  $('#c-int').innerHTML=integrations();
+}
+
+const map={'f-dept':'dept','f-ehr':'ehr','f-mds':'mds','f-win':'win'};
+Object.keys(map).forEach(id=>$('#'+id).addEventListener('change',e=>{f[map[id]]=e.target.value;render();}));
+
+function setLiveBadge(){
+  const el=$('#livemsg');
+  if(LIVE){ el.innerHTML='<span class="dot"></span> LIVE — synced with MySQL'; el.style.color='#16a34a'; }
+  else { el.innerHTML='<span class="dot" style="background:#d97706;box-shadow:0 0 0 3px #fef3c7"></span> MOCK data — start live_queue_server.py to go live'; el.style.color='#d97706'; }
+}
+async function fetchLive(){
+  try{
+    const res=await fetch(`${API_BASE}/api/metrics`,{cache:'no-store'});
+    if(!res.ok) throw new Error(res.status);
+    const d=await res.json();
+    if(d.mds && d.mds.length){ MDS=d.mds; poolLoad=d.pool_load??null; doneCount=d.done||0; issuesTotal=d.issues_total||0; LIVE=true; }
+  }catch(e){ LIVE=false; MDS=MOCK_MDS; poolLoad=null; }
+  setLiveBadge(); render();
+}
+fetchLive();
+setInterval(fetchLive, 5000);   // keep in sync with the queue + watchdog
+</script>
+</body>
+</html>

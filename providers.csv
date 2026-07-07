@@ -1,0 +1,601 @@
+provider_id,provider_name,specialty,ehr_system,turnaround_hours,batch_sending,avg_notes_per_day
+P0001,Dr. Diaz,Orthopedics,Cerner,12,batch,8
+P0002,Dr. Lopez,OB/GYN,Cerner,12,batch,7
+P0003,Dr. Zhang,Primary Care,Cerner,24,batch,13
+P0004,Dr. Adams,Pediatrics,Athena,12,batch,4
+P0005,Dr. Sharma,Dermatology,Epic,24,batch,13
+P0006,Dr. Choi,Pediatrics,Epic,12,single,5
+P0007,Dr. Klein,Pediatrics,Athena,24,batch,8
+P0008,Dr. Lee,Family Medicine,eCW,48,single,16
+P0009,Dr. Valdez,Orthopedics,Epic,24,single,10
+P0010,Dr. Vance,Orthopedics,Cerner,12,single,8
+P0011,Dr. Chen,Neurology,Cerner,48,single,3
+P0012,Dr. Cruz,Pediatrics,Epic,12,single,22
+P0013,Dr. Osei,Family Medicine,Epic,48,single,4
+P0014,Dr. Vidal,Neurology,Epic,24,single,12
+P0015,Dr. Reyes,Dermatology,Cerner,12,batch,8
+P0016,Dr. Tanaka,Primary Care,Epic,12,batch,25
+P0017,Dr. Yousef,Family Medicine,Athena,12,single,13
+P0018,Dr. Sharma,Neurology,Epic,24,single,28
+P0019,Dr. Park,Family Medicine,Athena,24,batch,12
+P0020,Dr. Underwood,Primary Care,Cerner,48,single,5
+P0021,Dr. Owens,Urgent Care,eCW,48,single,9
+P0022,Dr. Cole,Family Medicine,eCW,12,single,7
+P0023,Dr. Quinn,Neurology,Cerner,48,batch,15
+P0024,Dr. Ward,Dermatology,Athena,24,single,14
+P0025,Dr. Sato,Urgent Care,Epic,12,batch,7
+P0026,Dr. Chen,Family Medicine,Epic,24,batch,3
+P0027,Dr. Jensen,Pediatrics,Cerner,12,single,16
+P0028,Dr. Lam,Family Medicine,Athena,12,batch,15
+P0029,Dr. Choi,Urgent Care,Epic,24,single,8
+P0030,Dr. Nguyen,Cardiology,Epic,12,batch,13
+P0031,Dr. Jensen,Urgent Care,Epic,48,single,7
+P0032,Dr. Lopez,Pediatrics,eCW,48,batch,12
+P0033,Dr. Hughes,OB/GYN,Epic,12,batch,24
+P0034,Dr. Watts,Cardiology,eCW,48,single,11
+P0035,Dr. Bauer,Family Medicine,eCW,24,single,9
+P0036,Dr. Moreno,Primary Care,Cerner,48,batch,18
+P0037,Dr. Ibrahim,Pediatrics,Cerner,24,batch,7
+P0038,Dr. Hayes,Family Medicine,Epic,12,single,14
+P0039,Dr. Ali,OB/GYN,Cerner,24,batch,8
+P0040,Dr. Ortiz,Cardiology,eCW,48,batch,10
+P0041,Dr. Bauer,Primary Care,Cerner,12,batch,4
+P0042,Dr. Underwood,Cardiology,Epic,24,batch,27
+P0043,Dr. Rao,Gastroenterology,Athena,12,single,19
+P0044,Dr. Nguyen,Family Medicine,Cerner,12,batch,5
+P0045,Dr. Mehta,Family Medicine,Athena,24,batch,17
+P0046,Dr. Franklin,Primary Care,Athena,12,batch,5
+P0047,Dr. Holt,Family Medicine,Cerner,24,batch,8
+P0048,Dr. Ward,OB/GYN,Epic,24,single,9
+P0049,Dr. Fisher,Cardiology,Athena,12,batch,7
+P0050,Dr. Dixon,OB/GYN,eCW,24,single,4
+P0051,Dr. Walker,Dermatology,Athena,12,single,15
+P0052,Dr. Day,Pediatrics,Athena,12,single,3
+P0053,Dr. Chen,Pediatrics,Epic,48,batch,20
+P0054,Dr. Price,Family Medicine,Epic,24,single,21
+P0055,Dr. Reddy,Cardiology,Epic,48,single,18
+P0056,Dr. Hansen,OB/GYN,Epic,48,batch,6
+P0057,Dr. Ortiz,Cardiology,Epic,48,batch,20
+P0058,Dr. Zimmer,Family Medicine,Epic,24,single,12
+P0059,Dr. Ibrahim,Cardiology,eCW,48,single,10
+P0060,Dr. Martinez,Neurology,Cerner,24,batch,11
+P0061,Dr. Rao,Family Medicine,eCW,24,single,13
+P0062,Dr. Adams,Urgent Care,Epic,12,single,14
+P0063,Dr. Holt,Urgent Care,Cerner,24,single,28
+P0064,Dr. Khan,Family Medicine,Epic,24,single,4
+P0065,Dr. Chen,Orthopedics,Athena,12,batch,26
+P0066,Dr. Jensen,Pediatrics,Epic,48,single,15
+P0067,Dr. Foster,Urgent Care,Epic,24,single,18
+P0068,Dr. Chen,Pediatrics,Epic,48,single,4
+P0069,Dr. Patel,OB/GYN,Epic,48,single,26
+P0070,Dr. Holt,Cardiology,Cerner,24,single,25
+P0071,Dr. Underwood,Urgent Care,Cerner,24,batch,8
+P0072,Dr. Sato,Family Medicine,Epic,12,batch,12
+P0073,Dr. Ortiz,Family Medicine,Athena,12,batch,11
+P0074,Dr. Ibrahim,Neurology,Epic,24,single,6
+P0075,Dr. Ford,Cardiology,eCW,12,single,16
+P0076,Dr. Ustinov,Primary Care,Epic,24,single,25
+P0077,Dr. Ward,Neurology,Athena,48,single,6
+P0078,Dr. Sharma,Primary Care,Cerner,48,single,19
+P0079,Dr. Vidal,Dermatology,Epic,24,single,8
+P0080,Dr. Kumar,Urgent Care,Epic,12,batch,14
+P0081,Dr. Yamamoto,Neurology,Epic,48,batch,24
+P0082,Dr. Ward,Primary Care,Epic,48,batch,8
+P0083,Dr. Diaz,Primary Care,eCW,12,batch,4
+P0084,Dr. Owens,Urgent Care,Cerner,12,single,11
+P0085,Dr. Ferris,Orthopedics,Cerner,48,batch,9
+P0086,Dr. Dunn,OB/GYN,Cerner,48,batch,10
+P0087,Dr. Long,Orthopedics,Epic,24,batch,10
+P0088,Dr. Cole,Pediatrics,Athena,24,batch,14
+P0089,Dr. Edwards,Primary Care,Athena,12,single,16
+P0090,Dr. Gupta,Neurology,Epic,24,single,16
+P0091,Dr. Choi,Urgent Care,Cerner,24,batch,21
+P0092,Dr. Foster,OB/GYN,Athena,24,single,16
+P0093,Dr. Xu,Pediatrics,Epic,24,batch,7
+P0094,Dr. Johnson,Neurology,Cerner,24,batch,6
+P0095,Dr. Ellis,Urgent Care,Cerner,24,single,18
+P0096,Dr. Cruz,Cardiology,Cerner,24,single,14
+P0097,Dr. Ferris,Urgent Care,Cerner,24,single,12
+P0098,Dr. Young,Primary Care,Epic,24,single,12
+P0099,Dr. Moreno,Family Medicine,Epic,24,single,10
+P0100,Dr. Lee,Pediatrics,Epic,12,batch,13
+P0101,Dr. Garcia,Primary Care,Cerner,24,batch,24
+P0102,Dr. Brown,Primary Care,Cerner,24,batch,3
+P0103,Dr. Moreno,Family Medicine,Epic,12,single,9
+P0104,Dr. Cole,Primary Care,eCW,12,batch,15
+P0105,Dr. Klein,Orthopedics,Epic,24,single,15
+P0106,Dr. Klein,Cardiology,Epic,48,batch,12
+P0107,Dr. Khan,Family Medicine,Epic,12,batch,6
+P0108,Dr. Lam,Neurology,Epic,12,single,16
+P0109,Dr. Douglas,Primary Care,eCW,48,single,12
+P0110,Dr. Ward,Urgent Care,Epic,12,batch,3
+P0111,Dr. Novak,Family Medicine,Cerner,48,single,16
+P0112,Dr. Watts,Neurology,Epic,12,single,9
+P0113,Dr. Day,OB/GYN,Epic,12,batch,26
+P0114,Dr. Carter,Gastroenterology,eCW,24,batch,4
+P0115,Dr. Oliver,Urgent Care,Epic,12,single,16
+P0116,Dr. Lam,Dermatology,Epic,24,single,22
+P0117,Dr. Osei,Urgent Care,Epic,48,single,16
+P0118,Dr. Green,Primary Care,Epic,48,batch,9
+P0119,Dr. Ward,Orthopedics,Epic,12,single,16
+P0120,Dr. Garcia,Orthopedics,Epic,24,single,16
+P0121,Dr. Long,Primary Care,Cerner,12,batch,15
+P0122,Dr. Owens,Primary Care,Epic,12,single,13
+P0123,Dr. Iqbal,Gastroenterology,Epic,24,single,11
+P0124,Dr. Hayes,Cardiology,Cerner,48,single,6
+P0125,Dr. Park,Cardiology,Epic,12,single,26
+P0126,Dr. Nash,Dermatology,Athena,24,single,15
+P0127,Dr. Perry,Urgent Care,Athena,48,batch,15
+P0128,Dr. Ferris,Primary Care,Epic,48,batch,27
+P0129,Dr. Osei,Dermatology,eCW,12,single,10
+P0130,Dr. Holt,OB/GYN,Epic,48,batch,8
+P0131,Dr. Jensen,Dermatology,Epic,48,batch,10
+P0132,Dr. Stein,Pediatrics,Athena,24,batch,16
+P0133,Dr. Evans,OB/GYN,Cerner,12,single,4
+P0134,Dr. Gupta,Neurology,eCW,48,single,4
+P0135,Dr. Diaz,Neurology,Epic,48,batch,11
+P0136,Dr. Dixon,Family Medicine,Cerner,48,batch,6
+P0137,Dr. Ellis,Orthopedics,Epic,24,batch,16
+P0138,Dr. Brown,Family Medicine,Athena,24,batch,10
+P0139,Dr. Thomas,Urgent Care,eCW,12,single,16
+P0140,Dr. Zhang,Pediatrics,eCW,48,batch,14
+P0141,Dr. Watts,Gastroenterology,Epic,48,single,7
+P0142,Dr. Ferris,OB/GYN,eCW,48,single,21
+P0143,Dr. Douglas,Pediatrics,Cerner,24,single,11
+P0144,Dr. Long,Orthopedics,Cerner,24,batch,11
+P0145,Dr. Lee,Primary Care,Epic,24,batch,22
+P0146,Dr. Iqbal,Gastroenterology,Athena,12,single,13
+P0147,Dr. Sharma,Neurology,Athena,24,batch,12
+P0148,Dr. Blake,OB/GYN,Cerner,24,single,10
+P0149,Dr. Brown,Pediatrics,Epic,12,batch,13
+P0150,Dr. Mehta,Gastroenterology,eCW,12,batch,7
+P0151,Dr. Joshi,Cardiology,Epic,12,single,21
+P0152,Dr. Owens,Orthopedics,Epic,48,batch,10
+P0153,Dr. Vidal,Family Medicine,Epic,24,single,15
+P0154,Dr. Choi,Gastroenterology,Epic,24,batch,15
+P0155,Dr. Johnson,OB/GYN,Epic,24,batch,22
+P0156,Dr. Tanaka,Primary Care,Epic,48,single,5
+P0157,Dr. Patel,Family Medicine,eCW,48,batch,8
+P0158,Dr. Carter,Orthopedics,Epic,24,single,20
+P0159,Dr. Yousef,Primary Care,Epic,12,single,11
+P0160,Dr. Hayes,Pediatrics,Epic,48,batch,5
+P0161,Dr. Owens,Pediatrics,Cerner,12,batch,20
+P0162,Dr. Carter,Gastroenterology,Epic,12,single,10
+P0163,Dr. Valdez,Urgent Care,Cerner,12,single,17
+P0164,Dr. Price,Neurology,Cerner,24,single,6
+P0165,Dr. Franklin,Pediatrics,Cerner,24,single,3
+P0166,Dr. Silva,Cardiology,Epic,12,single,14
+P0167,Dr. Hayes,Cardiology,Cerner,24,single,8
+P0168,Dr. Oliver,Primary Care,Cerner,48,single,6
+P0169,Dr. Dixon,OB/GYN,Epic,24,batch,6
+P0170,Dr. Green,Cardiology,Epic,12,single,3
+P0171,Dr. Miller,Primary Care,Cerner,24,batch,7
+P0172,Dr. Rao,Gastroenterology,Epic,24,single,9
+P0173,Dr. Hayes,Dermatology,Epic,12,single,6
+P0174,Dr. Nguyen,Family Medicine,Epic,24,batch,4
+P0175,Dr. Bishop,Pediatrics,eCW,48,single,9
+P0176,Dr. Price,Orthopedics,Athena,12,batch,13
+P0177,Dr. Thomas,OB/GYN,Epic,48,single,11
+P0178,Dr. Diaz,Neurology,Epic,24,batch,11
+P0179,Dr. Blake,Cardiology,Epic,48,single,19
+P0180,Dr. Klein,Primary Care,Epic,12,batch,16
+P0181,Dr. Bauer,Urgent Care,Athena,12,batch,8
+P0182,Dr. Tran,Orthopedics,Cerner,12,batch,9
+P0183,Dr. Bauer,Family Medicine,Athena,48,batch,6
+P0184,Dr. Walker,Neurology,Epic,24,batch,14
+P0185,Dr. Day,Primary Care,Epic,12,single,26
+P0186,Dr. Cruz,Urgent Care,Cerner,24,batch,5
+P0187,Dr. Klein,Family Medicine,Epic,24,batch,10
+P0188,Dr. Grant,Family Medicine,Epic,12,single,12
+P0189,Dr. Vance,Cardiology,Epic,24,single,5
+P0190,Dr. Norris,Cardiology,Athena,12,batch,7
+P0191,Dr. Oliver,Primary Care,Epic,48,single,16
+P0192,Dr. Cole,Neurology,Cerner,48,batch,22
+P0193,Dr. Ibrahim,Primary Care,Epic,24,single,14
+P0194,Dr. Novak,Gastroenterology,Epic,12,batch,8
+P0195,Dr. Lopez,OB/GYN,Cerner,24,single,9
+P0196,Dr. Dunn,Urgent Care,Cerner,24,single,3
+P0197,Dr. Sharma,Urgent Care,eCW,12,single,8
+P0198,Dr. Holt,Urgent Care,Cerner,24,batch,23
+P0199,Dr. Sharma,Urgent Care,Cerner,12,single,14
+P0200,Dr. Stein,Primary Care,Epic,12,single,26
+P0201,Dr. Rahman,OB/GYN,Epic,24,single,15
+P0202,Dr. Zimmer,Primary Care,eCW,24,batch,19
+P0203,Dr. Day,Orthopedics,eCW,48,batch,14
+P0204,Dr. Novak,Primary Care,Epic,12,single,12
+P0205,Dr. Turner,Dermatology,Epic,48,batch,9
+P0206,Dr. Klein,Orthopedics,Epic,24,batch,26
+P0207,Dr. Vance,Pediatrics,Cerner,12,batch,16
+P0208,Dr. Ferris,Orthopedics,Athena,12,batch,24
+P0209,Dr. Young,OB/GYN,Epic,48,single,13
+P0210,Dr. Park,Pediatrics,Cerner,48,single,19
+P0211,Dr. Garcia,OB/GYN,Cerner,48,single,7
+P0212,Dr. Kelly,Pediatrics,Epic,12,batch,15
+P0213,Dr. Chen,Primary Care,Athena,48,single,15
+P0214,Dr. Ellis,Gastroenterology,Epic,12,batch,10
+P0215,Dr. Oliver,Pediatrics,Epic,12,batch,24
+P0216,Dr. Reyes,Neurology,Athena,24,single,17
+P0217,Dr. Turner,Family Medicine,Cerner,24,single,5
+P0218,Dr. Patel,Family Medicine,Epic,24,single,10
+P0219,Dr. Osei,Pediatrics,Cerner,12,single,4
+P0220,Dr. Adams,Cardiology,Cerner,12,batch,10
+P0221,Dr. Valdez,Gastroenterology,Epic,24,single,25
+P0222,Dr. Lam,Primary Care,Epic,24,batch,14
+P0223,Dr. Thomas,Pediatrics,Epic,24,batch,14
+P0224,Dr. Ustinov,Primary Care,Cerner,48,batch,16
+P0225,Dr. Moreno,Dermatology,Cerner,48,batch,16
+P0226,Dr. Zhang,Primary Care,Epic,12,batch,25
+P0227,Dr. Ward,Cardiology,Epic,12,single,3
+P0228,Dr. Rahman,OB/GYN,Epic,48,batch,16
+P0229,Dr. Anderson,OB/GYN,Epic,12,single,13
+P0230,Dr. Choi,Pediatrics,Epic,24,single,5
+P0231,Dr. Khan,Cardiology,Epic,12,batch,11
+P0232,Dr. Thomas,Neurology,Epic,24,single,15
+P0233,Dr. Hughes,Family Medicine,Epic,24,batch,27
+P0234,Dr. Diaz,Primary Care,Epic,24,single,3
+P0235,Dr. Norris,Family Medicine,Epic,24,single,16
+P0236,Dr. Wong,Dermatology,Epic,12,batch,14
+P0237,Dr. Foster,Orthopedics,eCW,12,batch,10
+P0238,Dr. Hansen,Family Medicine,Cerner,12,single,16
+P0239,Dr. Reyes,Family Medicine,Athena,24,single,10
+P0240,Dr. Ortiz,Pediatrics,Cerner,24,single,5
+P0241,Dr. Abbott,Pediatrics,Cerner,24,batch,12
+P0242,Dr. Zhang,Primary Care,Athena,12,single,14
+P0243,Dr. Yousef,Urgent Care,Epic,48,batch,16
+P0244,Dr. Dixon,Gastroenterology,Athena,12,single,16
+P0245,Dr. Sato,Urgent Care,Epic,48,single,11
+P0246,Dr. Quinn,Neurology,Epic,48,batch,4
+P0247,Dr. Underwood,Cardiology,Epic,24,batch,21
+P0248,Dr. Green,Pediatrics,Epic,48,batch,10
+P0249,Dr. Vance,Gastroenterology,Cerner,24,batch,14
+P0250,Dr. Cole,Pediatrics,Epic,48,batch,26
+P0251,Dr. Ali,Family Medicine,Athena,24,single,13
+P0252,Dr. Martinez,Orthopedics,Epic,48,single,3
+P0253,Dr. Underwood,Neurology,Epic,24,batch,14
+P0254,Dr. Ortiz,OB/GYN,Cerner,48,single,5
+P0255,Dr. Nguyen,Gastroenterology,Epic,24,batch,3
+P0256,Dr. Anderson,Primary Care,Athena,24,single,22
+P0257,Dr. Blake,OB/GYN,Epic,48,single,16
+P0258,Dr. Osei,OB/GYN,Epic,48,single,20
+P0259,Dr. Garcia,Gastroenterology,Epic,24,single,16
+P0260,Dr. Brown,Cardiology,Athena,24,single,15
+P0261,Dr. Cruz,Cardiology,Epic,24,batch,6
+P0262,Dr. Yousef,Gastroenterology,Epic,48,single,3
+P0263,Dr. Sharma,Cardiology,Cerner,24,batch,15
+P0264,Dr. Fisher,Gastroenterology,Epic,24,single,11
+P0265,Dr. Reddy,Orthopedics,Epic,48,batch,13
+P0266,Dr. Park,Orthopedics,Athena,24,single,3
+P0267,Dr. Stein,Cardiology,Epic,24,batch,28
+P0268,Dr. Hayes,Orthopedics,Epic,48,single,12
+P0269,Dr. Ford,Neurology,Epic,24,single,15
+P0270,Dr. Tanaka,Primary Care,Epic,24,single,6
+P0271,Dr. Turner,Cardiology,Epic,12,single,16
+P0272,Dr. Day,OB/GYN,Cerner,24,single,16
+P0273,Dr. Ortiz,Gastroenterology,eCW,24,single,13
+P0274,Dr. Young,Orthopedics,eCW,12,batch,21
+P0275,Dr. Zimmer,Pediatrics,Epic,24,batch,13
+P0276,Dr. Dunn,Cardiology,Cerner,24,single,19
+P0277,Dr. Kelly,Cardiology,eCW,12,single,16
+P0278,Dr. Vidal,Family Medicine,Epic,24,batch,8
+P0279,Dr. Foster,Gastroenterology,Epic,48,batch,3
+P0280,Dr. Abbott,Urgent Care,Epic,24,batch,19
+P0281,Dr. Lam,Urgent Care,Epic,12,single,9
+P0282,Dr. Lopez,OB/GYN,Cerner,12,single,17
+P0283,Dr. Walker,OB/GYN,Epic,48,single,6
+P0284,Dr. Xu,Pediatrics,eCW,48,single,17
+P0285,Dr. Ivanov,Cardiology,Epic,48,batch,25
+P0286,Dr. Reyes,Gastroenterology,Athena,24,batch,4
+P0287,Dr. Norris,Neurology,Epic,12,single,26
+P0288,Dr. Young,Orthopedics,Epic,48,single,25
+P0289,Dr. Cruz,Cardiology,Cerner,12,batch,12
+P0290,Dr. Anderson,Primary Care,Epic,48,single,9
+P0291,Dr. Valdez,Family Medicine,Cerner,12,batch,15
+P0292,Dr. Zimmer,Neurology,Athena,24,single,22
+P0293,Dr. Chen,Orthopedics,eCW,24,single,22
+P0294,Dr. Yousef,Urgent Care,eCW,48,single,20
+P0295,Dr. Hayes,Neurology,Athena,12,batch,10
+P0296,Dr. Owens,OB/GYN,Epic,24,single,11
+P0297,Dr. Sato,Family Medicine,Epic,24,single,16
+P0298,Dr. Jacobs,Pediatrics,Epic,24,single,13
+P0299,Dr. Bennett,Neurology,Epic,12,batch,6
+P0300,Dr. Ibrahim,Cardiology,Cerner,12,single,24
+P0301,Dr. Dixon,Primary Care,Epic,12,single,15
+P0302,Dr. Yamamoto,Cardiology,Epic,48,batch,8
+P0303,Dr. Reyes,OB/GYN,Cerner,24,batch,11
+P0304,Dr. Chen,Neurology,Athena,48,single,15
+P0305,Dr. Douglas,Gastroenterology,Epic,24,batch,28
+P0306,Dr. Evans,Neurology,Athena,24,single,17
+P0307,Dr. Ibrahim,Family Medicine,Epic,12,single,9
+P0308,Dr. Fisher,Family Medicine,Epic,12,batch,17
+P0309,Dr. Lee,Primary Care,Epic,48,single,14
+P0310,Dr. Silva,Family Medicine,eCW,24,batch,7
+P0311,Dr. Day,Dermatology,eCW,24,batch,14
+P0312,Dr. Rao,Dermatology,Epic,24,single,13
+P0313,Dr. Vidal,Cardiology,Epic,48,batch,16
+P0314,Dr. Bishop,OB/GYN,Epic,24,single,13
+P0315,Dr. Norris,Family Medicine,Epic,24,batch,12
+P0316,Dr. Yamamoto,Primary Care,Cerner,24,single,7
+P0317,Dr. Bishop,Neurology,Epic,12,single,9
+P0318,Dr. Young,Family Medicine,eCW,12,single,12
+P0319,Dr. Zimmer,Neurology,Epic,48,single,15
+P0320,Dr. Oliver,Urgent Care,Epic,12,single,10
+P0321,Dr. Blake,Pediatrics,Epic,48,single,15
+P0322,Dr. Chen,Primary Care,Cerner,12,single,15
+P0323,Dr. Zhang,Cardiology,Epic,24,single,14
+P0324,Dr. Nash,Family Medicine,eCW,24,single,5
+P0325,Dr. Blake,Family Medicine,Cerner,12,single,17
+P0326,Dr. Jensen,Gastroenterology,eCW,24,single,12
+P0327,Dr. Turner,Primary Care,Epic,24,batch,16
+P0328,Dr. Carter,Orthopedics,Epic,24,batch,13
+P0329,Dr. Kelly,Gastroenterology,Epic,48,single,19
+P0330,Dr. Miller,Primary Care,Cerner,12,single,5
+P0331,Dr. Bennett,Family Medicine,Epic,48,single,8
+P0332,Dr. Tanaka,Family Medicine,Athena,12,single,9
+P0333,Dr. Yamamoto,Primary Care,Epic,24,single,10
+P0334,Dr. Gupta,Urgent Care,Cerner,24,single,25
+P0335,Dr. Douglas,OB/GYN,Epic,48,single,9
+P0336,Dr. Tanaka,OB/GYN,eCW,48,single,5
+P0337,Dr. Ali,Primary Care,Cerner,48,single,10
+P0338,Dr. Cole,Cardiology,Epic,48,batch,22
+P0339,Dr. Day,Cardiology,Epic,48,single,14
+P0340,Dr. Gupta,Primary Care,Epic,12,single,15
+P0341,Dr. Perry,Dermatology,Epic,12,single,14
+P0342,Dr. Yamamoto,Gastroenterology,Epic,24,single,7
+P0343,Dr. Foster,Cardiology,Cerner,12,batch,11
+P0344,Dr. Ortiz,Neurology,Epic,12,single,13
+P0345,Dr. Lopez,Primary Care,Epic,24,single,9
+P0346,Dr. Yousef,Primary Care,Epic,24,batch,13
+P0347,Dr. Khan,Urgent Care,Cerner,24,single,7
+P0348,Dr. Yamamoto,Family Medicine,Epic,12,batch,4
+P0349,Dr. Edwards,Urgent Care,Epic,48,batch,28
+P0350,Dr. Hayes,Orthopedics,Cerner,24,batch,6
+P0351,Dr. Klein,Cardiology,Epic,48,batch,11
+P0352,Dr. Ivanov,Cardiology,eCW,12,batch,22
+P0353,Dr. Vega,Cardiology,Cerner,48,single,13
+P0354,Dr. Bennett,Pediatrics,Epic,48,batch,19
+P0355,Dr. Yousef,Neurology,Epic,24,single,5
+P0356,Dr. Ibrahim,Pediatrics,Athena,48,batch,13
+P0357,Dr. Price,Family Medicine,Epic,24,batch,16
+P0358,Dr. Vidal,Gastroenterology,Cerner,48,single,14
+P0359,Dr. Vidal,Neurology,Cerner,48,batch,8
+P0360,Dr. Norris,Cardiology,Cerner,24,single,14
+P0361,Dr. Gupta,Dermatology,Epic,12,batch,12
+P0362,Dr. Bennett,Urgent Care,Epic,24,single,3
+P0363,Dr. Lee,Urgent Care,Epic,48,batch,19
+P0364,Dr. Sharma,Cardiology,Epic,12,single,16
+P0365,Dr. Ito,Neurology,Epic,24,single,5
+P0366,Dr. Stein,Orthopedics,Athena,48,single,11
+P0367,Dr. Franklin,Cardiology,eCW,12,batch,8
+P0368,Dr. Bennett,Orthopedics,Epic,24,batch,15
+P0369,Dr. Bauer,Primary Care,Epic,48,single,3
+P0370,Dr. Vidal,Pediatrics,Epic,24,single,6
+P0371,Dr. Mehta,Gastroenterology,Epic,24,batch,5
+P0372,Dr. Klein,Pediatrics,Epic,24,single,26
+P0373,Dr. Reyes,Primary Care,Epic,12,batch,11
+P0374,Dr. Edwards,Gastroenterology,Cerner,24,batch,11
+P0375,Dr. Nash,Gastroenterology,Epic,12,single,14
+P0376,Dr. Nash,Dermatology,Epic,48,single,16
+P0377,Dr. Nash,Urgent Care,Epic,48,single,3
+P0378,Dr. Chen,Pediatrics,Epic,12,single,6
+P0379,Dr. Osei,Gastroenterology,Cerner,12,batch,14
+P0380,Dr. Fisher,Gastroenterology,Athena,24,batch,12
+P0381,Dr. Evans,Cardiology,Epic,24,single,10
+P0382,Dr. Ellis,Pediatrics,Epic,24,single,26
+P0383,Dr. Vance,Orthopedics,Cerner,48,single,26
+P0384,Dr. Johnson,Cardiology,Cerner,12,single,7
+P0385,Dr. Reddy,Family Medicine,eCW,24,batch,23
+P0386,Dr. Johnson,OB/GYN,Athena,12,single,8
+P0387,Dr. Foster,Cardiology,Athena,24,single,13
+P0388,Dr. Yamamoto,Orthopedics,Epic,24,single,7
+P0389,Dr. Vega,Neurology,eCW,24,single,9
+P0390,Dr. Choi,OB/GYN,Epic,48,single,10
+P0391,Dr. Bennett,Pediatrics,Epic,24,batch,5
+P0392,Dr. Dunn,Cardiology,Epic,48,single,17
+P0393,Dr. Long,Primary Care,Athena,24,batch,24
+P0394,Dr. Franklin,Urgent Care,Epic,24,batch,11
+P0395,Dr. Johnson,OB/GYN,Epic,24,batch,11
+P0396,Dr. Long,Primary Care,Epic,24,batch,10
+P0397,Dr. Moreno,Primary Care,Epic,24,single,9
+P0398,Dr. Patel,Neurology,eCW,24,batch,6
+P0399,Dr. Nguyen,Primary Care,Epic,24,batch,11
+P0400,Dr. Stein,Orthopedics,Epic,24,batch,16
+P0401,Dr. Bauer,Cardiology,Cerner,12,batch,12
+P0402,Dr. Miller,Primary Care,Epic,12,single,15
+P0403,Dr. Reyes,Cardiology,Epic,24,batch,13
+P0404,Dr. Vega,Pediatrics,Epic,48,single,7
+P0405,Dr. Ferris,Gastroenterology,Epic,24,single,20
+P0406,Dr. Owens,Urgent Care,Epic,24,batch,17
+P0407,Dr. Ortiz,Dermatology,Epic,48,single,11
+P0408,Dr. Jensen,Neurology,Epic,12,batch,3
+P0409,Dr. Bennett,Dermatology,Cerner,24,single,15
+P0410,Dr. Vidal,Primary Care,Cerner,12,batch,4
+P0411,Dr. Turner,Dermatology,Cerner,24,single,27
+P0412,Dr. Novak,Orthopedics,Cerner,24,single,3
+P0413,Dr. Owens,OB/GYN,Epic,24,batch,11
+P0414,Dr. Zimmer,Primary Care,Epic,12,single,13
+P0415,Dr. Quinn,Family Medicine,Cerner,48,single,3
+P0416,Dr. Franklin,Cardiology,Epic,12,single,10
+P0417,Dr. Reddy,Urgent Care,Epic,24,single,13
+P0418,Dr. Dunn,Pediatrics,Cerner,12,single,3
+P0419,Dr. Lam,Family Medicine,Epic,48,batch,17
+P0420,Dr. Abbott,Gastroenterology,Cerner,24,batch,14
+P0421,Dr. Jensen,Family Medicine,Cerner,12,single,4
+P0422,Dr. Fisher,Pediatrics,eCW,12,single,5
+P0423,Dr. Yousef,Cardiology,Epic,24,batch,28
+P0424,Dr. Kumar,Orthopedics,Epic,48,single,12
+P0425,Dr. Dixon,Primary Care,Epic,24,single,9
+P0426,Dr. Adams,Dermatology,Athena,24,single,12
+P0427,Dr. Ellis,Gastroenterology,Epic,48,single,5
+P0428,Dr. Douglas,Primary Care,Athena,24,single,10
+P0429,Dr. Park,Gastroenterology,Epic,48,batch,15
+P0430,Dr. Quinn,Orthopedics,Epic,12,batch,28
+P0431,Dr. Perry,Pediatrics,Epic,12,batch,7
+P0432,Dr. Nguyen,Primary Care,Epic,24,batch,12
+P0433,Dr. Kumar,Urgent Care,Epic,12,batch,9
+P0434,Dr. Perry,Family Medicine,Epic,24,single,9
+P0435,Dr. Hansen,Orthopedics,Athena,12,single,25
+P0436,Dr. Foster,Neurology,Epic,12,single,3
+P0437,Dr. Chen,Pediatrics,Epic,48,batch,10
+P0438,Dr. Hansen,Gastroenterology,eCW,12,single,8
+P0439,Dr. Quinn,Urgent Care,Epic,48,single,6
+P0440,Dr. Dunn,Primary Care,Epic,24,single,15
+P0441,Dr. Bauer,Family Medicine,eCW,12,batch,7
+P0442,Dr. Foster,Orthopedics,Cerner,24,single,10
+P0443,Dr. Reyes,Family Medicine,Epic,24,single,7
+P0444,Dr. Yamamoto,Pediatrics,Athena,24,single,14
+P0445,Dr. Xu,Cardiology,Epic,24,batch,21
+P0446,Dr. Lam,Primary Care,Cerner,48,single,18
+P0447,Dr. Ellis,Family Medicine,Epic,48,single,4
+P0448,Dr. Anderson,Gastroenterology,Epic,48,single,7
+P0449,Dr. Day,Cardiology,Cerner,48,batch,11
+P0450,Dr. Young,Gastroenterology,Athena,48,single,11
+P0451,Dr. Lopez,Urgent Care,Epic,24,batch,14
+P0452,Dr. Zhang,OB/GYN,Athena,24,batch,22
+P0453,Dr. Silva,Primary Care,Cerner,48,single,22
+P0454,Dr. Wong,Dermatology,Cerner,24,single,14
+P0455,Dr. Underwood,Primary Care,Cerner,24,single,14
+P0456,Dr. Bishop,Family Medicine,Cerner,48,single,7
+P0457,Dr. Yamamoto,Pediatrics,Epic,24,batch,15
+P0458,Dr. Cole,Pediatrics,Epic,24,single,20
+P0459,Dr. Nguyen,Orthopedics,eCW,12,single,5
+P0460,Dr. Lopez,Family Medicine,Athena,24,single,9
+P0461,Dr. Foster,Family Medicine,Cerner,24,single,9
+P0462,Dr. Choi,Cardiology,Epic,12,batch,22
+P0463,Dr. Miller,Gastroenterology,Athena,48,single,12
+P0464,Dr. Jensen,Family Medicine,Athena,12,batch,3
+P0465,Dr. Vance,Primary Care,Athena,12,batch,18
+P0466,Dr. Joshi,Cardiology,Athena,24,batch,15
+P0467,Dr. Miller,Primary Care,Epic,48,batch,13
+P0468,Dr. Martinez,Orthopedics,Epic,12,single,19
+P0469,Dr. Adams,Primary Care,Epic,12,single,12
+P0470,Dr. Ali,Primary Care,Epic,12,batch,21
+P0471,Dr. Lam,Pediatrics,Epic,24,batch,11
+P0472,Dr. Yamamoto,Cardiology,Epic,24,batch,12
+P0473,Dr. Cole,Pediatrics,Epic,48,single,5
+P0474,Dr. Dixon,Pediatrics,eCW,24,single,25
+P0475,Dr. Vidal,Urgent Care,Cerner,48,single,5
+P0476,Dr. Abbott,Primary Care,Epic,24,single,11
+P0477,Dr. Ito,Primary Care,Epic,48,single,19
+P0478,Dr. Khan,Primary Care,eCW,24,single,13
+P0479,Dr. Choi,Cardiology,eCW,12,batch,14
+P0480,Dr. Sato,Pediatrics,Epic,48,single,15
+P0481,Dr. Turner,Primary Care,Epic,24,single,18
+P0482,Dr. Miller,Gastroenterology,Athena,48,single,21
+P0483,Dr. Nash,Cardiology,Cerner,24,batch,15
+P0484,Dr. Rahman,Primary Care,Cerner,12,single,5
+P0485,Dr. Martinez,Primary Care,Epic,48,single,12
+P0486,Dr. Ferris,Primary Care,Epic,48,batch,10
+P0487,Dr. Bauer,Family Medicine,eCW,24,single,14
+P0488,Dr. Reddy,Pediatrics,Athena,12,single,9
+P0489,Dr. Zhang,Family Medicine,Athena,12,single,28
+P0490,Dr. Wong,Family Medicine,Athena,24,single,3
+P0491,Dr. Nash,Family Medicine,Cerner,12,single,14
+P0492,Dr. Hansen,Cardiology,Cerner,24,batch,11
+P0493,Dr. Bauer,Pediatrics,Athena,24,single,6
+P0494,Dr. Tanaka,Gastroenterology,Epic,48,single,9
+P0495,Dr. Ivanov,Family Medicine,Athena,24,single,15
+P0496,Dr. Thomas,OB/GYN,Epic,12,batch,15
+P0497,Dr. Adams,Gastroenterology,Cerner,24,single,13
+P0498,Dr. Nguyen,Cardiology,Epic,24,batch,13
+P0499,Dr. Abbott,Family Medicine,eCW,24,batch,12
+P0500,Dr. Hayes,OB/GYN,Epic,24,batch,6
+P0501,Dr. Hansen,Dermatology,eCW,24,single,12
+P0502,Dr. Abbott,Cardiology,Epic,24,single,27
+P0503,Dr. Martinez,Cardiology,Athena,48,single,3
+P0504,Dr. Day,Urgent Care,Epic,48,single,8
+P0505,Dr. Oliver,OB/GYN,Epic,24,single,14
+P0506,Dr. Ford,Cardiology,Epic,48,single,26
+P0507,Dr. Klein,Gastroenterology,Epic,48,single,23
+P0508,Dr. Dixon,Gastroenterology,Epic,48,batch,6
+P0509,Dr. Jacobs,Dermatology,Epic,48,batch,5
+P0510,Dr. Walker,Orthopedics,Epic,12,single,4
+P0511,Dr. Underwood,Gastroenterology,Epic,48,batch,15
+P0512,Dr. Moreno,Urgent Care,Epic,12,batch,9
+P0513,Dr. Tran,OB/GYN,Epic,24,single,8
+P0514,Dr. Novak,OB/GYN,Epic,24,single,3
+P0515,Dr. Lee,Cardiology,Epic,24,single,11
+P0516,Dr. Nash,Cardiology,Epic,12,single,23
+P0517,Dr. Chen,Primary Care,Cerner,12,single,11
+P0518,Dr. Abbott,Primary Care,Cerner,12,single,7
+P0519,Dr. Hayes,Orthopedics,eCW,24,single,8
+P0520,Dr. Holt,Primary Care,Epic,24,single,8
+P0521,Dr. Brown,Neurology,Epic,24,single,7
+P0522,Dr. Edwards,Neurology,Athena,12,single,3
+P0523,Dr. Osei,Pediatrics,Epic,12,batch,12
+P0524,Dr. Dixon,Cardiology,Epic,12,single,6
+P0525,Dr. Adams,Cardiology,Epic,12,batch,16
+P0526,Dr. Lopez,Primary Care,Athena,12,single,27
+P0527,Dr. Lee,Family Medicine,Epic,12,single,21
+P0528,Dr. Stein,Cardiology,Epic,24,batch,9
+P0529,Dr. Reyes,Primary Care,Cerner,12,batch,13
+P0530,Dr. Lopez,OB/GYN,Epic,24,batch,16
+P0531,Dr. Anderson,Family Medicine,Cerner,24,batch,19
+P0532,Dr. Watts,Primary Care,Cerner,48,single,7
+P0533,Dr. Cole,Urgent Care,Cerner,12,batch,9
+P0534,Dr. Choi,OB/GYN,eCW,12,single,6
+P0535,Dr. Ibrahim,Urgent Care,Epic,24,single,12
+P0536,Dr. Rao,Dermatology,Athena,24,single,15
+P0537,Dr. Foster,Orthopedics,Epic,24,single,7
+P0538,Dr. Joshi,OB/GYN,Epic,24,batch,24
+P0539,Dr. Jensen,OB/GYN,Athena,24,batch,7
+P0540,Dr. Norris,Family Medicine,Epic,48,batch,16
+P0541,Dr. Osei,Primary Care,Epic,12,single,10
+P0542,Dr. Evans,Urgent Care,Cerner,12,batch,13
+P0543,Dr. Bishop,OB/GYN,Epic,24,single,9
+P0544,Dr. Jacobs,Pediatrics,Epic,48,single,14
+P0545,Dr. Owens,Neurology,Epic,24,batch,13
+P0546,Dr. Wong,Gastroenterology,Cerner,12,batch,8
+P0547,Dr. Dixon,Neurology,Epic,24,batch,23
+P0548,Dr. Young,Family Medicine,Cerner,12,batch,27
+P0549,Dr. Ito,Gastroenterology,Epic,24,single,17
+P0550,Dr. Garcia,Gastroenterology,Cerner,24,single,19
+P0551,Dr. Walker,Neurology,Cerner,12,batch,14
+P0552,Dr. Anderson,Gastroenterology,Epic,24,single,6
+P0553,Dr. Lee,Dermatology,Epic,12,batch,13
+P0554,Dr. Yousef,Pediatrics,Athena,24,single,12
+P0555,Dr. Abbott,Family Medicine,Epic,24,single,27
+P0556,Dr. Walker,Dermatology,Cerner,24,batch,5
+P0557,Dr. Ford,Gastroenterology,Cerner,24,batch,13
+P0558,Dr. Franklin,OB/GYN,Athena,24,batch,8
+P0559,Dr. Iqbal,Primary Care,Athena,12,batch,3
+P0560,Dr. Lee,Neurology,Epic,24,batch,12
+P0561,Dr. Bishop,Neurology,Epic,24,single,9
+P0562,Dr. Anderson,OB/GYN,Epic,48,single,17
+P0563,Dr. Green,Primary Care,Epic,48,single,12
+P0564,Dr. Zimmer,OB/GYN,Cerner,24,single,12
+P0565,Dr. Young,Pediatrics,Epic,12,single,4
+P0566,Dr. Patel,Neurology,Epic,24,single,7
+P0567,Dr. Adams,Pediatrics,Epic,24,batch,5
+P0568,Dr. Long,Orthopedics,Cerner,24,single,14
+P0569,Dr. Zimmer,Primary Care,Epic,12,batch,7
+P0570,Dr. Ward,Primary Care,Cerner,12,batch,5
+P0571,Dr. Lee,Cardiology,Epic,48,single,27
+P0572,Dr. Rao,Primary Care,Epic,12,single,20
+P0573,Dr. Tanaka,Dermatology,Athena,24,single,5
+P0574,Dr. Kelly,Gastroenterology,Epic,24,single,16
+P0575,Dr. Lee,Urgent Care,Athena,12,single,19
+P0576,Dr. Vidal,Dermatology,Cerner,24,batch,12
+P0577,Dr. Franklin,OB/GYN,Athena,12,single,28
+P0578,Dr. Norris,Pediatrics,Athena,12,single,8
+P0579,Dr. Lopez,Cardiology,Epic,12,batch,4
+P0580,Dr. Dixon,OB/GYN,Epic,24,batch,8
+P0581,Dr. Adams,Primary Care,Cerner,24,single,10
+P0582,Dr. Park,Cardiology,Epic,48,batch,6
+P0583,Dr. Price,Cardiology,Epic,12,batch,13
+P0584,Dr. Silva,Dermatology,Epic,48,single,27
+P0585,Dr. Brown,Cardiology,Cerner,24,batch,7
+P0586,Dr. Yousef,Cardiology,eCW,24,single,22
+P0587,Dr. Norris,Family Medicine,Athena,12,batch,13
+P0588,Dr. Xu,Family Medicine,Cerner,24,batch,16
+P0589,Dr. Jensen,Orthopedics,Epic,12,batch,16
+P0590,Dr. Ustinov,Dermatology,Epic,24,batch,12
+P0591,Dr. Ito,Cardiology,Epic,24,single,7
+P0592,Dr. Ortiz,Cardiology,eCW,12,batch,28
+P0593,Dr. Gupta,Neurology,Epic,24,single,16
+P0594,Dr. Ustinov,Urgent Care,Athena,24,batch,10
+P0595,Dr. Reyes,Pediatrics,Athena,12,single,10
+P0596,Dr. Park,OB/GYN,Cerner,48,single,12
+P0597,Dr. Yousef,OB/GYN,Epic,48,single,11
+P0598,Dr. Chen,Cardiology,Athena,24,single,7
+P0599,Dr. Bennett,Gastroenterology,Epic,12,batch,26
+P0600,Dr. Reddy,Neurology,Epic,12,single,11

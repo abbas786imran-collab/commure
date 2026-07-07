@@ -1,0 +1,501 @@
+mds_id,mds_name,primary_specialty,secondary_specialty,primary_ehr,secondary_ehr,capacity_notes_per_day,universal_pool
+M0001,Hayden,Neurology,Dermatology,eCW,Allscripts,21,No
+M0002,Jesse,Family Medicine,Dermatology,Epic,NextGen,28,No
+M0003,Casey,Cardiology,Dermatology,Cerner,MEDITECH,36,No
+M0004,Rowan,OB/GYN,Dermatology,Epic,Greenway,34,No
+M0005,Casey,OB/GYN,Dermatology,eCW,Practice Fusion,30,No
+M0006,Logan,Primary Care,Dermatology,Cerner,DrChrono,28,No
+M0007,Riley,Pediatrics,Dermatology,Cerner,Allscripts,38,No
+M0008,Sasha,Family Medicine,Dermatology,Epic,NextGen,38,No
+M0009,River,Orthopedics,Dermatology,Epic,MEDITECH,28,No
+M0010,Wren,Cardiology,Dermatology,Epic,Greenway,32,No
+M0011,Justice,Cardiology,All,Epic,All,45,Yes
+M0012,Shawn,Urgent Care,Dermatology,Epic,Practice Fusion,24,No
+M0013,Parker,Urgent Care,Pediatrics,Epic,DrChrono,40,No
+M0014,Kai,Cardiology,Dermatology,Epic,Allscripts,31,No
+M0015,Rory,Orthopedics,Pediatrics,Epic,NextGen,27,No
+M0016,Blake,Urgent Care,Dermatology,Cerner,MEDITECH,35,No
+M0017,Hayden,Orthopedics,Pediatrics,Epic,Greenway,25,No
+M0018,Cameron,Orthopedics,Dermatology,Epic,Practice Fusion,21,No
+M0019,Robin,Primary Care,Pediatrics,Epic,DrChrono,40,No
+M0020,Remy,Gastroenterology,Dermatology,Cerner,Allscripts,21,No
+M0021,Morgan,Family Medicine,Pediatrics,Cerner,NextGen,32,No
+M0022,Peyton,Orthopedics,Dermatology,Cerner,MEDITECH,43,No
+M0023,Rory,Neurology,Pediatrics,Epic,Greenway,22,No
+M0024,Shawn,Family Medicine,Dermatology,eCW,Practice Fusion,35,No
+M0025,River,Family Medicine,Pediatrics,Epic,DrChrono,24,No
+M0026,Rory,Pediatrics,Dermatology,Athena,Allscripts,39,No
+M0027,Riley,Orthopedics,Pediatrics,Epic,NextGen,41,No
+M0028,Frankie,Cardiology,Dermatology,Cerner,MEDITECH,22,No
+M0029,Skyler,Family Medicine,Pediatrics,Epic,Greenway,20,No
+M0030,Justice,Family Medicine,Dermatology,eCW,Practice Fusion,41,No
+M0031,Kai,Urgent Care,Pediatrics,Cerner,DrChrono,25,No
+M0032,Tatum,Urgent Care,All,Cerner,All,45,Yes
+M0033,Kris,Gastroenterology,Dermatology,Epic,Allscripts,35,No
+M0034,Remy,Orthopedics,Pediatrics,Cerner,NextGen,20,No
+M0035,Lee,OB/GYN,Orthopedics,Cerner,MEDITECH,33,No
+M0036,Rowan,Gastroenterology,Dermatology,Athena,Greenway,42,No
+M0037,Parker,Gastroenterology,Orthopedics,eCW,Practice Fusion,35,No
+M0038,Skyler,Pediatrics,All,Epic,All,45,Yes
+M0039,Kris,Neurology,Pediatrics,Athena,DrChrono,38,No
+M0040,Jordan,Primary Care,Dermatology,Epic,Allscripts,44,No
+M0041,Phoenix,Family Medicine,OB/GYN,Epic,NextGen,39,No
+M0042,Cameron,OB/GYN,Orthopedics,Epic,MEDITECH,20,No
+M0043,Sam,Neurology,Pediatrics,Epic,Greenway,36,No
+M0044,Alex,Primary Care,Dermatology,Epic,Practice Fusion,26,No
+M0045,Winter,Neurology,Urgent Care,Epic,DrChrono,23,No
+M0046,Sasha,Primary Care,OB/GYN,Cerner,Allscripts,28,No
+M0047,Dakota,Pediatrics,Orthopedics,Cerner,NextGen,39,No
+M0048,Devon,Family Medicine,Pediatrics,Epic,MEDITECH,26,No
+M0049,Sam,Urgent Care,Dermatology,Cerner,Greenway,25,No
+M0050,Nico,Cardiology,Urgent Care,Epic,Practice Fusion,29,No
+M0051,Lee,Gastroenterology,OB/GYN,Cerner,DrChrono,43,No
+M0052,Justice,Primary Care,Orthopedics,Cerner,Allscripts,43,No
+M0053,Sam,Family Medicine,Pediatrics,Cerner,NextGen,25,No
+M0054,Kendall,Primary Care,Dermatology,Epic,MEDITECH,30,No
+M0055,Tatum,Pediatrics,Gastroenterology,Cerner,Greenway,42,No
+M0056,Skyler,Primary Care,Urgent Care,eCW,Practice Fusion,20,No
+M0057,Rory,Pediatrics,OB/GYN,Epic,DrChrono,39,No
+M0058,Emery,Urgent Care,Orthopedics,Epic,Allscripts,31,No
+M0059,Casey,Primary Care,Pediatrics,Cerner,NextGen,32,No
+M0060,Logan,Orthopedics,Dermatology,Epic,MEDITECH,39,No
+M0061,Lee,Primary Care,Gastroenterology,Athena,Greenway,40,No
+M0062,Alex,Urgent Care,OB/GYN,Epic,Practice Fusion,41,No
+M0063,Logan,OB/GYN,Urgent Care,Epic,DrChrono,21,No
+M0064,Kendall,Pediatrics,Orthopedics,Cerner,Allscripts,27,No
+M0065,Devon,Orthopedics,Pediatrics,Epic,NextGen,27,No
+M0066,Lane,Orthopedics,Dermatology,Epic,MEDITECH,28,No
+M0067,Reese,Pediatrics,Gastroenterology,Cerner,Greenway,32,No
+M0068,Logan,Gastroenterology,Urgent Care,Epic,Practice Fusion,42,No
+M0069,Finley,Primary Care,OB/GYN,Cerner,DrChrono,43,No
+M0070,Wren,Pediatrics,Orthopedics,Cerner,Allscripts,31,No
+M0071,Sage,Dermatology,Pediatrics,Epic,NextGen,26,No
+M0072,Avery,Urgent Care,Dermatology,Cerner,MEDITECH,28,No
+M0073,Kendall,Family Medicine,Neurology,Epic,Greenway,22,No
+M0074,Blake,Gastroenterology,All,eCW,All,45,Yes
+M0075,Riley,Gastroenterology,Urgent Care,Athena,Practice Fusion,45,No
+M0076,Ari,Gastroenterology,OB/GYN,Epic,DrChrono,32,No
+M0077,Lee,Gastroenterology,Orthopedics,Epic,Allscripts,30,No
+M0078,Frankie,Dermatology,Gastroenterology,Cerner,NextGen,38,No
+M0079,Hayden,OB/GYN,Pediatrics,Epic,MEDITECH,22,No
+M0080,Sam,Cardiology,Dermatology,eCW,Greenway,41,No
+M0081,Toni,Neurology,Gastroenterology,Epic,Practice Fusion,31,No
+M0082,Alex,Gastroenterology,Neurology,Cerner,DrChrono,28,No
+M0083,Finley,Family Medicine,Urgent Care,Epic,Allscripts,43,No
+M0084,Emery,Pediatrics,OB/GYN,Cerner,NextGen,25,No
+M0085,Reese,Urgent Care,Orthopedics,Epic,MEDITECH,38,No
+M0086,Jamie,Family Medicine,Pediatrics,Cerner,Greenway,26,No
+M0087,Noel,Urgent Care,Dermatology,Epic,Practice Fusion,27,No
+M0088,Oakley,OB/GYN,Neurology,Epic,DrChrono,27,No
+M0089,Reese,Pediatrics,Gastroenterology,Epic,Allscripts,23,No
+M0090,Finley,Primary Care,Urgent Care,Cerner,NextGen,41,No
+M0091,Alex,Urgent Care,OB/GYN,Athena,MEDITECH,37,No
+M0092,Phoenix,Dermatology,Orthopedics,Epic,Greenway,39,No
+M0093,Remy,Cardiology,Pediatrics,eCW,Practice Fusion,38,No
+M0094,Jesse,OB/GYN,Dermatology,Epic,DrChrono,44,No
+M0095,Sage,OB/GYN,Neurology,Epic,Allscripts,44,No
+M0096,Drew,Gastroenterology,Urgent Care,Cerner,NextGen,33,No
+M0097,Marlowe,Urgent Care,Gastroenterology,Epic,MEDITECH,31,No
+M0098,Devon,Cardiology,OB/GYN,Athena,Greenway,34,No
+M0099,Ari,Dermatology,Orthopedics,Cerner,Practice Fusion,30,No
+M0100,Alex,Neurology,Pediatrics,Cerner,DrChrono,32,No
+M0101,Winter,Gastroenterology,Dermatology,Epic,Allscripts,28,No
+M0102,Riley,Family Medicine,Neurology,Epic,NextGen,35,No
+M0103,Blake,Dermatology,Family Medicine,Epic,MEDITECH,35,No
+M0104,Cameron,Urgent Care,Gastroenterology,Cerner,Greenway,31,No
+M0105,Avery,Cardiology,Urgent Care,Epic,Practice Fusion,25,No
+M0106,Peyton,Gastroenterology,OB/GYN,Cerner,DrChrono,23,No
+M0107,Toni,Neurology,Orthopedics,Epic,Allscripts,33,No
+M0108,Noel,Pediatrics,Dermatology,Epic,NextGen,43,No
+M0109,Toni,Primary Care,Pediatrics,Epic,MEDITECH,33,No
+M0110,Remy,Urgent Care,Family Medicine,Athena,Greenway,36,No
+M0111,Winter,Gastroenterology,Neurology,Athena,Practice Fusion,29,No
+M0112,Phoenix,Family Medicine,Gastroenterology,Cerner,DrChrono,32,No
+M0113,Lane,Primary Care,Urgent Care,Epic,Allscripts,28,No
+M0114,Emerson,Urgent Care,OB/GYN,Epic,NextGen,43,No
+M0115,Rowan,Cardiology,Orthopedics,Epic,MEDITECH,37,No
+M0116,Riley,OB/GYN,Pediatrics,Epic,Greenway,33,No
+M0117,Justice,Primary Care,Dermatology,Cerner,Practice Fusion,39,No
+M0118,Peyton,Family Medicine,Neurology,Cerner,DrChrono,37,No
+M0119,Lee,Family Medicine,Gastroenterology,Epic,Allscripts,30,No
+M0120,Jesse,Orthopedics,Family Medicine,Athena,NextGen,34,No
+M0121,Skyler,OB/GYN,Urgent Care,Cerner,MEDITECH,34,No
+M0122,Kai,Orthopedics,OB/GYN,Athena,Greenway,40,No
+M0123,Blake,Pediatrics,Orthopedics,Epic,Practice Fusion,39,No
+M0124,Phoenix,Gastroenterology,Pediatrics,eCW,DrChrono,22,No
+M0125,Parker,Family Medicine,Dermatology,Epic,Allscripts,40,No
+M0126,Sage,Cardiology,Family Medicine,Cerner,NextGen,32,No
+M0127,Ellis,Family Medicine,Neurology,Athena,MEDITECH,31,No
+M0128,Logan,Neurology,Gastroenterology,eCW,Greenway,33,No
+M0129,Phoenix,Family Medicine,Urgent Care,Epic,Practice Fusion,43,No
+M0130,Riley,Family Medicine,OB/GYN,eCW,DrChrono,42,No
+M0131,Oakley,Neurology,Orthopedics,Epic,Allscripts,23,No
+M0132,Salem,Primary Care,Pediatrics,Epic,NextGen,21,No
+M0133,Avery,Primary Care,Dermatology,Cerner,MEDITECH,22,No
+M0134,Tatum,Primary Care,Cardiology,Epic,Greenway,40,No
+M0135,Skyler,OB/GYN,Family Medicine,Epic,Practice Fusion,27,No
+M0136,Ellis,Neurology,Gastroenterology,Cerner,DrChrono,24,No
+M0137,Lane,Gastroenterology,Neurology,Epic,Allscripts,41,No
+M0138,Wren,Cardiology,Urgent Care,Epic,NextGen,35,No
+M0139,Justice,Urgent Care,OB/GYN,Cerner,MEDITECH,28,No
+M0140,Jordan,Gastroenterology,Orthopedics,eCW,Greenway,42,No
+M0141,Robin,Gastroenterology,Pediatrics,Cerner,Practice Fusion,40,No
+M0142,Salem,Neurology,Dermatology,Cerner,DrChrono,36,No
+M0143,Marlowe,Orthopedics,Cardiology,Epic,Allscripts,31,No
+M0144,Parker,Urgent Care,Family Medicine,Athena,NextGen,34,No
+M0145,Cameron,Cardiology,Neurology,Epic,MEDITECH,29,No
+M0146,Logan,Primary Care,Gastroenterology,Athena,Greenway,24,No
+M0147,Hayden,Cardiology,Urgent Care,Cerner,Practice Fusion,42,No
+M0148,Kris,OB/GYN,Orthopedics,Epic,DrChrono,20,No
+M0149,Toni,Neurology,OB/GYN,Epic,Allscripts,27,No
+M0150,Nico,Pediatrics,Dermatology,Epic,NextGen,33,No
+M0151,Dakota,OB/GYN,Pediatrics,Epic,MEDITECH,25,No
+M0152,Sasha,Neurology,Cardiology,Epic,Greenway,32,No
+M0153,Finley,Family Medicine,Neurology,Epic,Practice Fusion,27,No
+M0154,Toni,Gastroenterology,Family Medicine,eCW,DrChrono,45,No
+M0155,Sage,Neurology,Gastroenterology,Epic,Allscripts,43,No
+M0156,Sage,Gastroenterology,Urgent Care,Epic,NextGen,22,No
+M0157,Taylor,Family Medicine,OB/GYN,Epic,MEDITECH,34,No
+M0158,Sage,Orthopedics,Pediatrics,Cerner,Greenway,35,No
+M0159,Bailey,Family Medicine,Orthopedics,Epic,Practice Fusion,37,No
+M0160,Gray,Primary Care,Dermatology,Epic,DrChrono,24,No
+M0161,Elliot,Neurology,Cardiology,Epic,Allscripts,22,No
+M0162,Jesse,Primary Care,Family Medicine,Epic,NextGen,33,No
+M0163,Toni,Cardiology,Neurology,Epic,MEDITECH,31,No
+M0164,Sam,Urgent Care,Gastroenterology,Epic,Greenway,22,No
+M0165,Kai,Pediatrics,Urgent Care,Epic,Practice Fusion,44,No
+M0166,Marlowe,Cardiology,OB/GYN,Epic,DrChrono,26,No
+M0167,Riley,OB/GYN,Orthopedics,Athena,Allscripts,20,No
+M0168,Lee,Primary Care,Pediatrics,Cerner,NextGen,32,No
+M0169,Ellis,Pediatrics,Dermatology,Epic,MEDITECH,21,No
+M0170,Jamie,Family Medicine,Cardiology,Athena,Greenway,36,No
+M0171,Oakley,Orthopedics,Family Medicine,Epic,Practice Fusion,41,No
+M0172,Winter,Dermatology,All,Epic,All,43,Yes
+M0173,Nico,Primary Care,Neurology,Cerner,DrChrono,28,No
+M0174,Val,Urgent Care,Gastroenterology,Epic,Allscripts,21,No
+M0175,Oakley,OB/GYN,Urgent Care,eCW,NextGen,27,No
+M0176,Winter,Orthopedics,All,Epic,All,45,Yes
+M0177,Harper,Family Medicine,OB/GYN,Epic,MEDITECH,27,No
+M0178,Casey,Primary Care,Orthopedics,Cerner,Greenway,42,No
+M0179,Shawn,Urgent Care,Pediatrics,Epic,Practice Fusion,44,No
+M0180,Lane,Primary Care,Dermatology,Epic,DrChrono,41,No
+M0181,Kris,Orthopedics,Cardiology,Cerner,Allscripts,21,No
+M0182,Kai,Cardiology,Family Medicine,Cerner,NextGen,45,No
+M0183,Jesse,Primary Care,Neurology,Epic,MEDITECH,37,No
+M0184,Kris,Pediatrics,Gastroenterology,Epic,Greenway,34,No
+M0185,Bailey,Neurology,Urgent Care,Cerner,Practice Fusion,31,No
+M0186,Riley,Neurology,OB/GYN,Athena,DrChrono,35,No
+M0187,Nico,Neurology,Orthopedics,Epic,Allscripts,42,No
+M0188,Peyton,Urgent Care,Pediatrics,Epic,NextGen,31,No
+M0189,Frankie,Cardiology,Dermatology,Epic,MEDITECH,39,No
+M0190,Nico,OB/GYN,Cardiology,Epic,Greenway,36,No
+M0191,Taylor,Primary Care,Family Medicine,Athena,Practice Fusion,37,No
+M0192,Alex,Cardiology,Neurology,Athena,DrChrono,36,No
+M0193,Morgan,Cardiology,Gastroenterology,Athena,Allscripts,39,No
+M0194,Lee,Pediatrics,Urgent Care,Cerner,NextGen,30,No
+M0195,Micah,Neurology,OB/GYN,eCW,MEDITECH,32,No
+M0196,Devon,Family Medicine,Orthopedics,Epic,Greenway,37,No
+M0197,Taylor,Primary Care,Pediatrics,Epic,Practice Fusion,40,No
+M0198,Gray,Cardiology,Dermatology,Cerner,DrChrono,22,No
+M0199,Jordan,Primary Care,Cardiology,Epic,Allscripts,21,No
+M0200,Jesse,Family Medicine,Neurology,Epic,NextGen,21,No
+M0201,River,Gastroenterology,Family Medicine,Epic,MEDITECH,35,No
+M0202,Ari,Gastroenterology,Urgent Care,Cerner,Greenway,21,No
+M0203,Shawn,Cardiology,Gastroenterology,Cerner,Practice Fusion,20,No
+M0204,Oakley,OB/GYN,Orthopedics,Cerner,DrChrono,22,No
+M0205,Emerson,Urgent Care,OB/GYN,Epic,Allscripts,37,No
+M0206,Salem,Neurology,Pediatrics,Epic,NextGen,31,No
+M0207,Drew,Pediatrics,Dermatology,Athena,MEDITECH,28,No
+M0208,Elliot,Gastroenterology,Cardiology,Epic,Greenway,29,No
+M0209,Oakley,Primary Care,Family Medicine,eCW,Practice Fusion,23,No
+M0210,Parker,Primary Care,Neurology,Cerner,DrChrono,26,No
+M0211,Micah,Family Medicine,Gastroenterology,Epic,Allscripts,40,No
+M0212,Nico,Dermatology,Urgent Care,Cerner,NextGen,33,No
+M0213,Lee,Neurology,OB/GYN,Cerner,MEDITECH,31,No
+M0214,Ari,Orthopedics,Pediatrics,Cerner,Greenway,23,No
+M0215,Morgan,Family Medicine,Orthopedics,Cerner,Practice Fusion,36,No
+M0216,Lane,Cardiology,Dermatology,Cerner,DrChrono,39,No
+M0217,Reese,Urgent Care,Primary Care,eCW,Allscripts,37,No
+M0218,Winter,Dermatology,Cardiology,Athena,NextGen,33,No
+M0219,Dakota,Neurology,Family Medicine,Athena,MEDITECH,30,No
+M0220,Peyton,Orthopedics,Neurology,Cerner,Greenway,32,No
+M0221,Jamie,Neurology,Gastroenterology,Epic,Practice Fusion,34,No
+M0222,Avery,Urgent Care,OB/GYN,Epic,DrChrono,21,No
+M0223,Shawn,Dermatology,Urgent Care,Epic,Allscripts,24,No
+M0224,Val,Dermatology,Orthopedics,Epic,NextGen,27,No
+M0225,Winter,Family Medicine,Pediatrics,Epic,MEDITECH,42,No
+M0226,Wren,Pediatrics,Dermatology,Cerner,Greenway,37,No
+M0227,Peyton,Gastroenterology,Primary Care,Epic,Practice Fusion,21,No
+M0228,Kai,Urgent Care,Cardiology,Epic,DrChrono,31,No
+M0229,Quinn,OB/GYN,All,Epic,All,45,Yes
+M0230,Peyton,Cardiology,Family Medicine,Epic,Allscripts,26,No
+M0231,Elliot,Neurology,Gastroenterology,Epic,NextGen,35,No
+M0232,Rory,Family Medicine,Neurology,Athena,MEDITECH,42,No
+M0233,Wren,Gastroenterology,Urgent Care,Epic,Greenway,40,No
+M0234,Elliot,Cardiology,OB/GYN,Athena,Practice Fusion,32,No
+M0235,Drew,Primary Care,Orthopedics,eCW,DrChrono,30,No
+M0236,Rory,Cardiology,Pediatrics,Epic,Allscripts,23,No
+M0237,Parker,OB/GYN,Dermatology,Cerner,NextGen,39,No
+M0238,Emerson,OB/GYN,Primary Care,Athena,MEDITECH,32,No
+M0239,Logan,Primary Care,Cardiology,Epic,Greenway,37,No
+M0240,Winter,Gastroenterology,Family Medicine,Cerner,Practice Fusion,27,No
+M0241,Devon,Primary Care,Neurology,Cerner,DrChrono,32,No
+M0242,Kris,Dermatology,Gastroenterology,Cerner,Allscripts,36,No
+M0243,Dakota,Primary Care,Urgent Care,Epic,NextGen,32,No
+M0244,Blake,Primary Care,OB/GYN,Epic,MEDITECH,38,No
+M0245,Nico,Neurology,Orthopedics,Epic,Greenway,22,No
+M0246,Dakota,Cardiology,Pediatrics,Athena,Practice Fusion,24,No
+M0247,Hayden,Neurology,Dermatology,Cerner,DrChrono,35,No
+M0248,Peyton,Cardiology,Primary Care,Epic,Allscripts,39,No
+M0249,Logan,Dermatology,Cardiology,Epic,NextGen,22,No
+M0250,Dakota,Family Medicine,Neurology,Epic,MEDITECH,38,No
+M0251,Micah,Primary Care,Family Medicine,Epic,Greenway,31,No
+M0252,Winter,Cardiology,Gastroenterology,Epic,Practice Fusion,40,No
+M0253,Val,Primary Care,Urgent Care,Epic,DrChrono,31,No
+M0254,Toni,Orthopedics,OB/GYN,Epic,Allscripts,24,No
+M0255,Rory,Urgent Care,Orthopedics,Epic,NextGen,41,No
+M0256,Kris,Cardiology,Pediatrics,Cerner,MEDITECH,22,No
+M0257,Drew,Primary Care,Dermatology,Epic,Greenway,39,No
+M0258,Justice,OB/GYN,Primary Care,Athena,Practice Fusion,29,No
+M0259,Ari,Primary Care,Cardiology,Athena,DrChrono,29,No
+M0260,Bailey,Urgent Care,Family Medicine,Epic,eCW,43,No
+M0261,Oakley,Gastroenterology,Neurology,Cerner,Allscripts,44,No
+M0262,Hayden,Family Medicine,Gastroenterology,Cerner,NextGen,24,No
+M0263,Micah,Neurology,Urgent Care,Epic,MEDITECH,38,No
+M0264,Logan,OB/GYN,Orthopedics,Epic,Greenway,25,No
+M0265,Noel,Primary Care,OB/GYN,Athena,Practice Fusion,39,No
+M0266,Frankie,Family Medicine,Pediatrics,Cerner,DrChrono,20,No
+M0267,Micah,Primary Care,Dermatology,Epic,eCW,41,No
+M0268,Gray,Cardiology,Primary Care,Epic,Allscripts,40,No
+M0269,Skyler,Cardiology,Family Medicine,Cerner,NextGen,42,No
+M0270,Winter,Primary Care,Cardiology,Epic,MEDITECH,39,No
+M0271,Morgan,Gastroenterology,Neurology,Epic,Greenway,34,No
+M0272,Charlie,Gastroenterology,Urgent Care,Epic,Practice Fusion,27,No
+M0273,Val,OB/GYN,Gastroenterology,Epic,DrChrono,32,No
+M0274,Bailey,Neurology,OB/GYN,Epic,eCW,31,No
+M0275,Val,Cardiology,Orthopedics,Epic,Allscripts,36,No
+M0276,Drew,Family Medicine,Pediatrics,Cerner,NextGen,32,No
+M0277,Rory,OB/GYN,Dermatology,eCW,MEDITECH,37,No
+M0278,Parker,Dermatology,Primary Care,Epic,Greenway,32,No
+M0279,Finley,Orthopedics,Cardiology,Cerner,Practice Fusion,36,No
+M0280,Tatum,Dermatology,Family Medicine,Athena,DrChrono,41,No
+M0281,Quinn,Family Medicine,Neurology,Cerner,eCW,33,No
+M0282,Wren,Dermatology,Gastroenterology,Cerner,Allscripts,34,No
+M0283,Oakley,Gastroenterology,Urgent Care,Cerner,NextGen,38,No
+M0284,Toni,Gastroenterology,OB/GYN,Epic,MEDITECH,24,No
+M0285,Charlie,Cardiology,Orthopedics,Athena,Greenway,24,No
+M0286,Wren,Urgent Care,Pediatrics,eCW,Practice Fusion,24,No
+M0287,Peyton,Orthopedics,Dermatology,eCW,DrChrono,30,No
+M0288,Marlowe,Primary Care,Cardiology,eCW,Allscripts,23,No
+M0289,River,Family Medicine,Primary Care,Athena,eCW,43,No
+M0290,Winter,Primary Care,Family Medicine,Athena,NextGen,33,No
+M0291,Val,Dermatology,Neurology,Epic,MEDITECH,40,No
+M0292,Sage,OB/GYN,Gastroenterology,Epic,Greenway,26,No
+M0293,Morgan,Primary Care,Urgent Care,Epic,Practice Fusion,39,No
+M0294,Shawn,Orthopedics,OB/GYN,Cerner,DrChrono,27,No
+M0295,Parker,Orthopedics,Pediatrics,Cerner,eCW,31,No
+M0296,Lee,Primary Care,Orthopedics,Epic,Allscripts,36,No
+M0297,Hayden,Pediatrics,Dermatology,Cerner,NextGen,31,No
+M0298,Skyler,Family Medicine,Primary Care,Epic,MEDITECH,24,No
+M0299,Parker,Family Medicine,All,Epic,All,44,Yes
+M0300,Sage,Dermatology,Cardiology,eCW,Greenway,27,No
+M0301,Noel,Neurology,Family Medicine,Athena,Practice Fusion,22,No
+M0302,Ellis,Family Medicine,Neurology,Athena,DrChrono,35,No
+M0303,Justice,Neurology,Gastroenterology,Epic,eCW,27,No
+M0304,Lee,Urgent Care,OB/GYN,Epic,Allscripts,43,No
+M0305,Elliot,Pediatrics,Urgent Care,Epic,NextGen,39,No
+M0306,Peyton,OB/GYN,Orthopedics,Cerner,MEDITECH,36,No
+M0307,Charlie,Orthopedics,Pediatrics,Athena,Greenway,36,No
+M0308,Frankie,Primary Care,Dermatology,Athena,Practice Fusion,21,No
+M0309,Quinn,OB/GYN,Primary Care,Cerner,DrChrono,32,No
+M0310,Casey,Dermatology,Cardiology,Cerner,eCW,36,No
+M0311,Drew,Neurology,Family Medicine,Epic,Allscripts,34,No
+M0312,Val,Cardiology,Neurology,Athena,NextGen,29,No
+M0313,Dakota,Urgent Care,Gastroenterology,Epic,MEDITECH,21,No
+M0314,Remy,Neurology,Urgent Care,Epic,Greenway,40,No
+M0315,Elliot,Urgent Care,OB/GYN,Cerner,Practice Fusion,25,No
+M0316,Remy,Pediatrics,Orthopedics,Cerner,DrChrono,24,No
+M0317,Winter,Cardiology,Pediatrics,Epic,eCW,25,No
+M0318,Remy,Urgent Care,Dermatology,Cerner,Allscripts,26,No
+M0319,Finley,OB/GYN,Primary Care,Epic,NextGen,42,No
+M0320,Charlie,Orthopedics,Cardiology,Athena,MEDITECH,42,No
+M0321,Finley,Neurology,Family Medicine,Epic,Greenway,34,No
+M0322,Finley,Orthopedics,Neurology,Cerner,Practice Fusion,32,No
+M0323,Kendall,Neurology,Gastroenterology,Cerner,DrChrono,25,No
+M0324,Skyler,Cardiology,Urgent Care,Epic,eCW,25,No
+M0325,Peyton,OB/GYN,Orthopedics,Athena,Allscripts,24,No
+M0326,Kai,Family Medicine,OB/GYN,Epic,NextGen,42,No
+M0327,Val,Primary Care,Pediatrics,Epic,MEDITECH,44,No
+M0328,Taylor,Dermatology,Primary Care,Cerner,Greenway,23,No
+M0329,Noel,OB/GYN,Dermatology,Epic,Practice Fusion,44,No
+M0330,Frankie,Family Medicine,Cardiology,Epic,DrChrono,35,No
+M0331,Alex,Gastroenterology,Family Medicine,Cerner,eCW,35,No
+M0332,Robin,Family Medicine,Neurology,Cerner,Allscripts,34,No
+M0333,Finley,Urgent Care,Gastroenterology,Cerner,NextGen,20,No
+M0334,Nico,Family Medicine,Urgent Care,Epic,MEDITECH,40,No
+M0335,Rory,Gastroenterology,OB/GYN,Epic,Greenway,25,No
+M0336,Sasha,Primary Care,Orthopedics,Epic,Practice Fusion,24,No
+M0337,Micah,Pediatrics,Dermatology,Cerner,DrChrono,39,No
+M0338,Wren,Cardiology,Pediatrics,Epic,eCW,23,No
+M0339,Morgan,Urgent Care,Primary Care,Epic,Allscripts,29,No
+M0340,Ari,Orthopedics,Cardiology,Cerner,NextGen,38,No
+M0341,Morgan,Pediatrics,Family Medicine,eCW,MEDITECH,43,No
+M0342,Casey,Gastroenterology,Neurology,Epic,Greenway,29,No
+M0343,Remy,Cardiology,Gastroenterology,Epic,Practice Fusion,22,No
+M0344,River,Neurology,Urgent Care,Cerner,DrChrono,29,No
+M0345,Harper,Urgent Care,OB/GYN,Cerner,eCW,28,No
+M0346,Cameron,Cardiology,Orthopedics,Cerner,Allscripts,42,No
+M0347,Drew,Family Medicine,Pediatrics,Epic,NextGen,43,No
+M0348,Logan,Dermatology,Primary Care,eCW,MEDITECH,35,No
+M0349,Shawn,Neurology,Dermatology,eCW,Greenway,42,No
+M0350,Shawn,Cardiology,Family Medicine,Athena,Practice Fusion,28,No
+M0351,Tatum,Gastroenterology,Cardiology,Epic,DrChrono,24,No
+M0352,Jesse,Orthopedics,Neurology,Cerner,eCW,40,No
+M0353,Toni,Urgent Care,Gastroenterology,Epic,Allscripts,39,No
+M0354,Taylor,Family Medicine,Urgent Care,eCW,NextGen,20,No
+M0355,Frankie,Primary Care,OB/GYN,Cerner,MEDITECH,23,No
+M0356,Oakley,Neurology,Orthopedics,Athena,Greenway,33,No
+M0357,Blake,Urgent Care,Pediatrics,Epic,Practice Fusion,45,No
+M0358,Alex,Orthopedics,Dermatology,Cerner,DrChrono,42,No
+M0359,Sam,Cardiology,Primary Care,Epic,eCW,29,No
+M0360,Winter,Gastroenterology,Cardiology,Athena,Allscripts,23,No
+M0361,Blake,Neurology,Family Medicine,Epic,NextGen,38,No
+M0362,Bailey,Orthopedics,Neurology,Athena,MEDITECH,26,No
+M0363,Blake,Cardiology,Gastroenterology,eCW,Greenway,35,No
+M0364,Toni,OB/GYN,Urgent Care,Epic,Practice Fusion,24,No
+M0365,Emerson,Urgent Care,OB/GYN,Epic,DrChrono,37,No
+M0366,Frankie,OB/GYN,Orthopedics,Athena,eCW,33,No
+M0367,Drew,OB/GYN,Pediatrics,Athena,Allscripts,29,No
+M0368,Devon,Gastroenterology,Dermatology,Epic,NextGen,37,No
+M0369,Peyton,Primary Care,All,Cerner,All,45,Yes
+M0370,Sam,OB/GYN,Primary Care,Epic,MEDITECH,24,No
+M0371,Bailey,Cardiology,Family Medicine,Epic,Greenway,32,No
+M0372,River,Orthopedics,Cardiology,Epic,Practice Fusion,39,No
+M0373,Shawn,Cardiology,Neurology,Epic,DrChrono,45,No
+M0374,Charlie,Neurology,Gastroenterology,Athena,eCW,42,No
+M0375,Cameron,Primary Care,Urgent Care,Epic,Allscripts,27,No
+M0376,River,Cardiology,OB/GYN,eCW,NextGen,26,No
+M0377,Morgan,Gastroenterology,Orthopedics,Epic,MEDITECH,45,No
+M0378,Noel,Primary Care,Pediatrics,eCW,Greenway,34,No
+M0379,Toni,Gastroenterology,Dermatology,Epic,Practice Fusion,36,No
+M0380,Blake,Primary Care,Cardiology,eCW,DrChrono,43,No
+M0381,Val,OB/GYN,Primary Care,Athena,eCW,24,No
+M0382,Gray,Neurology,Family Medicine,Athena,Allscripts,36,No
+M0383,Jordan,Orthopedics,Neurology,Epic,NextGen,21,No
+M0384,Charlie,Urgent Care,Gastroenterology,Athena,MEDITECH,23,No
+M0385,Casey,Primary Care,Urgent Care,Cerner,Greenway,39,No
+M0386,Blake,OB/GYN,Orthopedics,Epic,Practice Fusion,21,No
+M0387,Lee,Primary Care,OB/GYN,Cerner,DrChrono,29,No
+M0388,Kris,Primary Care,Pediatrics,Epic,eCW,26,No
+M0389,Noel,Cardiology,Dermatology,Epic,Allscripts,37,No
+M0390,Ellis,Cardiology,Primary Care,Cerner,NextGen,28,No
+M0391,Sage,Primary Care,Cardiology,Epic,MEDITECH,39,No
+M0392,Gray,Gastroenterology,Family Medicine,Epic,Greenway,31,No
+M0393,Sage,Gastroenterology,Neurology,Epic,Practice Fusion,42,No
+M0394,Peyton,Pediatrics,Gastroenterology,Epic,DrChrono,22,No
+M0395,Remy,Cardiology,Urgent Care,Epic,eCW,34,No
+M0396,Bailey,Primary Care,OB/GYN,Epic,Allscripts,41,No
+M0397,Skyler,Primary Care,Orthopedics,Epic,NextGen,33,No
+M0398,Charlie,Cardiology,Pediatrics,Cerner,MEDITECH,38,No
+M0399,Ari,Orthopedics,Dermatology,Cerner,Greenway,39,No
+M0400,Blake,Cardiology,Primary Care,Athena,Practice Fusion,42,No
+M0401,Toni,Neurology,Cardiology,Cerner,DrChrono,44,No
+M0402,Peyton,Neurology,All,Epic,All,45,Yes
+M0403,Frankie,OB/GYN,Family Medicine,Epic,eCW,29,No
+M0404,Charlie,Neurology,Gastroenterology,Athena,Allscripts,35,No
+M0405,Parker,Family Medicine,Neurology,Epic,NextGen,39,No
+M0406,Rowan,Family Medicine,Urgent Care,Epic,MEDITECH,42,No
+M0407,Blake,OB/GYN,Orthopedics,Athena,Greenway,30,No
+M0408,Bailey,Urgent Care,OB/GYN,Epic,Practice Fusion,23,No
+M0409,Frankie,Cardiology,Pediatrics,Athena,DrChrono,29,No
+M0410,Shawn,Neurology,Dermatology,Cerner,Athena,36,No
+M0411,Rory,Primary Care,Cardiology,Cerner,eCW,23,No
+M0412,Sasha,Cardiology,Primary Care,Epic,Allscripts,29,No
+M0413,Avery,Gastroenterology,Family Medicine,Cerner,NextGen,27,No
+M0414,Nico,Orthopedics,Neurology,Epic,MEDITECH,35,No
+M0415,Blake,Cardiology,Gastroenterology,Epic,Greenway,42,No
+M0416,Sam,Orthopedics,Urgent Care,eCW,Practice Fusion,38,No
+M0417,Marlowe,Pediatrics,OB/GYN,Cerner,DrChrono,25,No
+M0418,Emery,Orthopedics,Pediatrics,Cerner,Athena,42,No
+M0419,Jesse,Gastroenterology,Orthopedics,Epic,eCW,39,No
+M0420,Nico,Urgent Care,Dermatology,Epic,Allscripts,34,No
+M0421,Avery,Family Medicine,Primary Care,Epic,NextGen,23,No
+M0422,Shawn,Neurology,Cardiology,Athena,MEDITECH,32,No
+M0423,Sasha,Cardiology,Family Medicine,Cerner,Greenway,22,No
+M0424,Jordan,Family Medicine,Neurology,Athena,Practice Fusion,44,No
+M0425,Alex,Orthopedics,Gastroenterology,Athena,DrChrono,41,No
+M0426,Marlowe,Primary Care,Urgent Care,Epic,Athena,39,No
+M0427,Noel,Gastroenterology,OB/GYN,Epic,eCW,30,No
+M0428,Sam,Cardiology,Orthopedics,eCW,Allscripts,29,No
+M0429,Dakota,OB/GYN,Pediatrics,Cerner,NextGen,31,No
+M0430,Robin,Dermatology,Primary Care,Epic,MEDITECH,36,No
+M0431,Jordan,Urgent Care,Dermatology,Athena,Greenway,21,No
+M0432,Nico,Cardiology,Family Medicine,eCW,Practice Fusion,20,No
+M0433,Rory,Neurology,Cardiology,eCW,DrChrono,23,No
+M0434,Justice,OB/GYN,Neurology,Epic,Athena,33,No
+M0435,Avery,Neurology,Gastroenterology,Cerner,eCW,42,No
+M0436,Skyler,Cardiology,Urgent Care,Epic,Allscripts,26,No
+M0437,Hayden,Orthopedics,OB/GYN,Epic,NextGen,37,No
+M0438,Rowan,Cardiology,Orthopedics,Athena,MEDITECH,24,No
+M0439,Justice,Cardiology,Pediatrics,Cerner,Greenway,24,No
+M0440,Sasha,Primary Care,Dermatology,Epic,Practice Fusion,43,No
+M0441,Micah,OB/GYN,Primary Care,Epic,DrChrono,24,No
+M0442,Sasha,Primary Care,Cardiology,Athena,eCW,34,No
+M0443,Ari,OB/GYN,Family Medicine,Cerner,Athena,33,No
+M0444,Frankie,Orthopedics,Neurology,Cerner,Allscripts,37,No
+M0445,Skyler,Pediatrics,Gastroenterology,Epic,NextGen,25,No
+M0446,Alex,Urgent Care,OB/GYN,Cerner,MEDITECH,43,No
+M0447,Kendall,Family Medicine,Urgent Care,Epic,Greenway,37,No
+M0448,Casey,Gastroenterology,Orthopedics,eCW,Practice Fusion,38,No
+M0449,Rowan,Urgent Care,Pediatrics,Epic,DrChrono,35,No
+M0450,Finley,Dermatology,Primary Care,Epic,Athena,43,No
+M0451,Phoenix,Gastroenterology,Dermatology,eCW,Allscripts,44,No
+M0452,Logan,Family Medicine,Cardiology,Epic,eCW,39,No
+M0453,Hayden,Primary Care,Family Medicine,Cerner,NextGen,41,No
+M0454,Emery,Dermatology,Neurology,Cerner,MEDITECH,37,No
+M0455,Val,Pediatrics,Gastroenterology,Cerner,Greenway,30,No
+M0456,Alex,Gastroenterology,Urgent Care,Epic,Practice Fusion,36,No
+M0457,Peyton,OB/GYN,Orthopedics,Cerner,DrChrono,33,No
+M0458,Toni,Cardiology,OB/GYN,Epic,Athena,25,No
+M0459,Shawn,Primary Care,Pediatrics,Cerner,eCW,43,No
+M0460,Riley,Pediatrics,Dermatology,Epic,Allscripts,35,No
+M0461,Peyton,Gastroenterology,Primary Care,Epic,NextGen,29,No
+M0462,Tatum,Pediatrics,Cardiology,Epic,MEDITECH,35,No
+M0463,Kendall,Primary Care,Family Medicine,Epic,Greenway,45,No
+M0464,Jordan,Family Medicine,Neurology,Cerner,Practice Fusion,28,No
+M0465,Alex,Pediatrics,Gastroenterology,Cerner,DrChrono,39,No
+M0466,Robin,Family Medicine,Urgent Care,Cerner,Athena,41,No
+M0467,Toni,Urgent Care,OB/GYN,Epic,eCW,45,No
+M0468,Jesse,Neurology,Orthopedics,Epic,Allscripts,36,No
+M0469,Blake,OB/GYN,Pediatrics,eCW,NextGen,24,No
+M0470,Rory,Orthopedics,Dermatology,Epic,MEDITECH,35,No
+M0471,Cameron,Neurology,Primary Care,Athena,Greenway,27,No
+M0472,Elliot,Orthopedics,Cardiology,Cerner,Practice Fusion,26,No
+M0473,River,Gastroenterology,Family Medicine,Epic,DrChrono,40,No
+M0474,Rory,Family Medicine,Neurology,Epic,Athena,25,No
+M0475,Hayden,Urgent Care,Gastroenterology,Epic,eCW,43,No
+M0476,Marlowe,Dermatology,Urgent Care,Epic,Allscripts,41,No
+M0477,Hayden,Neurology,OB/GYN,Epic,NextGen,36,No
+M0478,Alex,OB/GYN,Orthopedics,Epic,MEDITECH,45,No
+M0479,Devon,Urgent Care,Pediatrics,Epic,Greenway,36,No
+M0480,Casey,Neurology,Dermatology,Epic,Practice Fusion,37,No
+M0481,Phoenix,Orthopedics,Primary Care,Epic,DrChrono,40,No
+M0482,Blake,Pediatrics,Cardiology,Epic,Athena,45,No
+M0483,Sasha,Primary Care,Family Medicine,Cerner,eCW,34,No
+M0484,Jamie,Pediatrics,Neurology,Epic,Allscripts,41,No
+M0485,Noel,Gastroenterology,Urgent Care,Cerner,NextGen,41,No
+M0486,Morgan,Neurology,Gastroenterology,Epic,MEDITECH,20,No
+M0487,River,Orthopedics,OB/GYN,Epic,Greenway,33,No
+M0488,Gray,Primary Care,Orthopedics,Cerner,Practice Fusion,31,No
+M0489,Taylor,Family Medicine,Pediatrics,Epic,DrChrono,21,No
+M0490,Finley,Primary Care,Dermatology,Epic,Athena,39,No
+M0491,River,Orthopedics,Primary Care,Epic,eCW,39,No
+M0492,Charlie,Orthopedics,Cardiology,eCW,Allscripts,22,No
+M0493,Jordan,Pediatrics,Family Medicine,Epic,NextGen,44,No
+M0494,Peyton,OB/GYN,Neurology,Athena,MEDITECH,25,No
+M0495,Ari,OB/GYN,Gastroenterology,Epic,Greenway,29,No
+M0496,Emery,Urgent Care,OB/GYN,Cerner,Practice Fusion,28,No
+M0497,Ari,Neurology,Urgent Care,eCW,DrChrono,44,No
+M0498,Riley,Pediatrics,Orthopedics,Epic,Athena,22,No
+M0499,Drew,Family Medicine,Pediatrics,Epic,eCW,30,No
+M0500,Riley,Dermatology,Primary Care,eCW,Allscripts,28,No
