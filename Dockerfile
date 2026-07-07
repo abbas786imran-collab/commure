@@ -15,5 +15,4 @@ COPY . .
 COPY --from=frontend /app/matcher/dist ./matcher/dist
 ENV PORT=8080
 EXPOSE 8080
-# single worker (one watchdog thread + consistent in-memory cache), threaded for concurrency
-CMD gunicorn -b 0.0.0.0:${PORT} -w 1 -k gthread --threads 8 --timeout 120 live_queue_server:app
+CMD ["sh", "-c", "gunicorn -b 0.0.0.0:${PORT:-8080} -w 1 -k gthread --threads 8 --timeout 120 live_queue_server:app"]
